@@ -364,3 +364,16 @@ nl:
         kunnen in elke sector vrijkomen.
         Met dit schuifje wordt de hoeveelheid van deze uitstoot in het toekomstjaar ingesteld.
         <br/><br/> In de 'Common Reporting Tables (CRT)' van het UNFCCC wordt deze uitstoot geclassificeerd als 'ind_CO2'.
+    # Delayed emissions
+    share_of_molecules_other_utilisation_delayed_emitted_co2:
+      title: Uitgestoten uitgesteld
+      short_description:
+      description: |
+        Met dit schuifje kun je bepalen welk deel van de uitgestelde emissies wordt uitgestoten
+        en dus in <b>inbegrepen</b> in de totale CO<sub>2</sub>-emissies van jouw scenario.
+    share_of_molecules_other_utilisation_delayed_indefinitely_co2:
+      title: Onbepaalde tijd uitgesteld
+      short_description:
+      description: |
+        Met dit schuifje kun je bepalen welk deel van de uitgestelde emissies voor onbepaalde tijd wordt 
+        uitgesteld en dus is <b>uitgesloten</b> van de totale CO<sub>2</sub>-emissies van jouw scenario.

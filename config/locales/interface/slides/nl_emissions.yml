@@ -1,53 +1,33 @@
 nl:
   slides:
-    other_emissions_overview:
-      title: Overzicht
-      short_description:
-      description: |
-        Het ETM rekent automatisch uit hoeveel CO<sub>2</sub> er wordt uitgestoten door het gebruik van energie.
-        Naast deze CO<sub>2</sub> zijn er nog andere bronnen die leiden tot uitstoot van broeikasgassen (BKG).
-        Deze ‘overige emissies’ zijn op te delen in 5 groepen:
-        <ul><li>Andere broeikasgassen die vrijkomen door energiegebruik, zoals methaan (CH<sub>4</sub>) of lachgas
-        (N<sub>2</sub>O) </li>
-        <li>CO<sub>2</sub>-uitstoot door ‘niet-energetische’ activiteiten, bijvoorbeeld het gebruik van grondstoffen
-        in de industrie of de productie van cement</li>
-        <li>Andere broeikasgassen die vrijkomen door ‘niet-energetische’ activiteiten, zoals methaanuitstoot van mest
-        in de landbouw</li>
-        <li>Indirecte CO<sub>2</sub>-uitstoot door de atmosferische oxidatie van methaan (CH<sub>4</sub>),
-        koolstofmonoxide (CO) en niet-methaan vluchtige organische stoffen (NMVOS) in allerlei sectoren </li>
-        <li> Uitgestelde CO<sub>2</sub>-emissies die worden veroorzaakt door de afvang van CO<sub>2</sub> voor
-        'Overig hergebruik'
-        </li></ul>
-        <br/>
-        In deze sectie komen deze ‘overige’ broeikasgassen en niet-energetische emissies aanbod. Per sector kun je
-        zien hoeveel overige broeikasgassen er worden uitgestoten als gevolg van energiegebruik (‘energetische
-        overige BKG’), hoeveel niet-energetische CO<sub>2</sub> wordt uitgestoten en hoeveel niet-energetische
-        overige broeikasgassen. Met schuifjes kun je aangeven hoe deze uitstoot in de toekomst gaat veranderen in
-        onderstaande sectoren. Als laatste kun je de indirecte en uitgestelde CO<sub>2</sub>-emissies aanpassen.<br/><br/>
-        Meer informatie is te vinden in onze <a href="https://docs.energytransitionmodel.com/main/greenhouse-gases"
-        target="_blank">documentatie</a>.
-    other_emissions_agriculture:
-      title: Landbouw
-      short_description:
-      description: |
-        Hoeveel ‘overige’ emissies worden er in de toekomst uitgestoten door de landbouw? Dit is
-        bijvoorbeeld methaanuitstoot van landbouwdieren (‘fermentatie’), bemesting en landbewerking. Hieronder
-        kun je voor de belangrijkste emissiebronnen aannames maken over de toe- of afname van niet-energetische
-        CO<sub>2</sub> en overige broeikasgasemissies (BKG). <br /><br />
-        In de grafiek zie je de uitstoot van de verschillende emissiebronnen voor het heden en de toekomst.
     other_emissions_direct_agriculture:
       title: Landbouw
       short_description:
       description: |
         Stel hier de niet-energetische CO<sub>2</sub>- en de overige broeikasgasemissies van
-        landbouw in.
+        landbouw in. Deze emissies omvatten broeikasgassen door energiegebruik van machines en
+        kassen, methaan (CH<sub>4</sub>) van landbouwdieren en mest, lachgas (N<sub>2</sub>O) door
+        landbewerking en CO<sub>2</sub> door het gebruik van kalk.
     other_emissions_direct_overview:
       title: Overzicht
       short_description:
       description: |
-        In deze sectie kunnen de overige broeikasgasemissies in het toekomstjaar worden aangepast
-        voor de <b>directe emissies</b>. Let op: de directe emissiemethode is momenteel in
-        ontwikkeling. Lees hierover meer in de
+        Het ETM rekent automatisch uit hoeveel CO<sub>2</sub> er wordt uitgestoten door het gebruik
+        van energie. Naast deze CO<sub>2</sub> zijn er nog andere bronnen die leiden tot uitstoot van
+        broeikasgassen (BKG). In deze sectie stel je deze ‘overige’ emissies per sector in, in kton
+        per jaar in het toekomstjaar. Ze zijn op te delen in vier groepen:
+        <ul><li>Andere broeikasgassen die vrijkomen door energiegebruik, zoals methaan
+        (CH<sub>4</sub>) of lachgas (N<sub>2</sub>O)</li>
+        <li>CO<sub>2</sub>-uitstoot door ‘niet-energetische’ activiteiten, bijvoorbeeld het gebruik
+        van grondstoffen in de industrie of de productie van cement</li>
+        <li>Andere broeikasgassen die vrijkomen door ‘niet-energetische’ activiteiten, zoals
+        methaanuitstoot van mest in de landbouw</li>
+        <li>Indirecte CO<sub>2</sub>-uitstoot door de atmosferische oxidatie van methaan
+        (CH<sub>4</sub>), koolstofmonoxide (CO) en niet-methaan vluchtige organische stoffen (NMVOS).
+        Deze stel je in onder ‘Overig’.</li></ul>
+        Als laatste kun je bepalen welk deel van de uitgestelde CO<sub>2</sub>-emissies door ‘Overig
+        hergebruik’ van afgevangen CO<sub>2</sub> voor onbepaalde tijd wordt uitgesteld.<br/><br/>
+        Meer informatie is te vinden in onze
         <a href="https://docs.energytransitionmodel.com/main/direct-emissions"
         target="_blank">documentatie</a>.
     other_emissions_direct_built_environment:
@@ -90,39 +70,7 @@ nl:
       description: |
         Stel hier de niet-energetische CO<sub>2</sub>- en overige broeikasgasemissies van
         landgebruik en bosbouw (LULUCF) in.
-    other_emissions_industry:
-      title: Industrie en Energie
-      short_description:
-      description: 'Hoeveel ‘overige’ emissies worden er in de toekomst uitgestoten in de industrie en energiesector?
-      Dit zijn bijvoorbeeld procesemissies die vrijkomen in industriële processen (hoofdzakelijk CO<sub>2</sub>),
-      emissies uit afvalstortplaatsen (hoofdzakelijk methaan) en bij de productie van elektriciteit en warmte
-      (methaan en lachgas). Hieronder kun je voor de belangrijkste emissiebronnen aannames maken over de toe- of
-      afname van niet-energetische CO<sub>2</sub> en overige broeikasgasemissies (BKG).<br /><br />
-      In de grafiek zie je de uitstoot van de verschillende emissiebronnen voor het heden en de toekomst.'
-    other_emissions_built_environment:
-      title: Gebouwde Omgeving
-      short_description:
-      description: 'Hoeveel ‘overige’ emissies worden er in de toekomst uitgestoten in de gebouwde omgeving? Dit zijn
-      met name methaanemissies die vrijkomen uit verwarmingsketels. Hieronder kun je voor de huishoudsector en
-      gebouwensector aangeven of de uitstoot van deze broeikasgassen toe- of afneemt.<br /><br />
-      In de grafiek zie je de uitstoot van de verschillende emissiebronnen voor het heden en de toekomst.'
-    other_emissions_transport:
-      title: Transport
-      short_description:
-      description: 'Hoeveel ‘overige’ emissies worden er in de toekomst uitgestoten in de transportsector? Dit zijn
-      met name methaan- en lachgasemissies in uitlaatgassen. Hieronder kun je aangeven of de uitstoot van deze
-      broeikasgassen toe- of afneemt.
-      <br /><br />
-      In de grafiek zie je de uitstoot van de verschillende emissiebronnen voor het heden en de toekomst.'
-    other_emissions_indirect:
-      title: Indirecte emissies
-      short_description:
-      description: |
-        Hoeveel indirecte CO<sub>2</sub>-emissies worden er in de toekomst uitgestoten? ‘Indirecte emissies’
-        zijn CO<sub>2</sub>- emissies veroorzaakt door atmosferische oxidatie van methaan (CH<sub>4</sub>), koolstofmonoxide (CO) en niet-methaan
-        vluchtige organische stoffen (NMVOS). Deze emissies worden vaak uitgestoten tijdens non-energetische processen zoals de opslag van mest, chemische processen of
-        het gebruik van solventen. Door de grote verscheidenheid aan oorzaken kunnen indirecte emissies in allerlei sectoren ontstaan (landbouw, industrie, huishoudens en andere sectoren).
-    other_emissions_delayed:
+    other_emissions_direct_delayed:
       title: Uitgestelde emissies
       short_description:
       description: |

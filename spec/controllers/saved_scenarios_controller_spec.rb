@@ -262,7 +262,7 @@ describe SavedScenariosController, vcr: true do
 
       it 'returns unprocessable entity' do
         request
-        expect(response).to have_http_status(:unprocessable_entity)
+        expect(response).to have_http_status(:unprocessable_content)
       end
 
       it 'returns the message to show' do
@@ -288,7 +288,7 @@ describe SavedScenariosController, vcr: true do
 
       it 'returns unprocessable entity' do
         request
-        expect(response).to have_http_status(:unprocessable_entity)
+        expect(response).to have_http_status(:unprocessable_content)
       end
 
       it 'does not save the scenario in MyETM' do

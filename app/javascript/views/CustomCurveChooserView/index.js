@@ -137,13 +137,14 @@ function formatCurveScenarioInfo(scenario, t) {
   var info = $('<dl />');
   info.append('<dt>' + t('imported_from') + '</dt>');
   info.append(
-    '<dd>' +
-      scenario.source_scenario_title +
-      '<br/>' +
-      t('areas.' + scenario.source_dataset_key) +
-      ' ' +
-      scenario.source_end_year +
-      '</dd>'
+    $('<dd />')
+      .text(scenario.source_scenario_title)
+      .append('<br/>')
+      .append(
+        document.createTextNode(
+          t('areas.' + scenario.source_dataset_key) + ' ' + scenario.source_end_year
+        )
+      )
   );
 
   return info;

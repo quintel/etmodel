@@ -77,10 +77,7 @@ class Engine::Area < ActiveResource::Base
     if country? || try(:base_dataset).blank?
       self
     else
-      # Remove a trailing year from the dataset key.
-      base_key = base_dataset.gsub(/\d{4}$/, '')
-
-      self.class.find_by_country_memoized(base_key).country_area || self
+      base_area&.country_area || self
     end
   end
 
@@ -92,14 +89,24 @@ class Engine::Area < ActiveResource::Base
   # Returns an Engine::Scenario.
   def top_level_area
     if try(:base_dataset).present?
-      # Remove a trailing year from the dataset key.
-      base_key = base_dataset.gsub(/\d{4}$/, '')
-
-      # rubocop:disable Rails/DynamicFindBy
-      self.class.find_by_country_memoized(base_key)&.top_level_area || self
-      # rubocop:enable Rails/DynamicFindBy
+      base_area&.top_level_area || self
     else
       self
     end
+  end
+
+  private
+
+  # Internal: The area of the base dataset.
+  #
+  # Prefers the area without a trailing year (e.g. "nl" for "nl2023"). Falls back to the base
+  # dataset itself when that area is not available in ETEngine.
+  #
+  # Returns an Engine::Area or nil.
+  def base_area
+    # rubocop:disable Rails/DynamicFindBy
+    self.class.find_by_country_memoized(base_dataset.gsub(/\d{4}$/, '')) ||
+      self.class.find_by_country_memoized(base_dataset)
+    # rubocop:enable Rails/DynamicFindBy
   end
 end

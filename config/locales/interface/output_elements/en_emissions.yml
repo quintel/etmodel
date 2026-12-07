@@ -4,7 +4,39 @@ en:
     emissions_overview:
       title: Total greenhouse gas emissions (CO<sub>2</sub> eq)
       short_description:
-      description: "Overview of total emissions"
+      description: "Total greenhouse gas emissions of all sectors, split into energetic and non-energetic CO<sub>2</sub> and other greenhouse gases, and indirect CO<sub>2</sub> emissions. Includes LULUCF and international transport."
+    emissions_agriculture:
+      title: Greenhouse gas emissions Agriculture (CO<sub>2</sub> eq)
+      short_description:
+      description: "Greenhouse gas emissions of agriculture from energy use, for example by machines and greenhouses, and from non-energetic processes, such as livestock, manure, soil cultivation and the use of lime."
+    emissions_built_environment:
+      title: Greenhouse gas emissions Built Environment (CO<sub>2</sub> eq)
+      short_description:
+      description: "Greenhouse gas emissions of households and buildings from energy use, such as heating, cooling, lighting, appliances and cooking."
+    emissions_industry:
+      title: Greenhouse gas emissions Industry (CO<sub>2</sub> eq)
+      short_description:
+      description: "Greenhouse gas emissions of industry from energy use and from non-energetic processes, such as the use of feedstock in the chemical industry or the production of steel and aluminium."
+    emissions_energy:
+      title: Greenhouse gas emissions Energy (CO<sub>2</sub> eq)
+      short_description:
+      description: "Greenhouse gas emissions of the energy sector from the production of electricity, heat, fuels, hydrogen and methanol, fugitive emissions and CCUS. Non-energetic CO<sub>2</sub> includes the delayed CO<sub>2</sub> emissions of 'Other utilisation' of captured CO<sub>2</sub>."
+    emissions_transport:
+      title: Greenhouse gas emissions Transport (CO<sub>2</sub> eq)
+      short_description:
+      description: "Greenhouse gas emissions of national transport and of international aviation and navigation."
+    emissions_other:
+      title: Greenhouse gas emissions Other (CO<sub>2</sub> eq)
+      short_description:
+      description: "Greenhouse gas emissions of other sectors and other transportation, and indirect CO<sub>2</sub> emissions caused by the atmospheric oxidation of methane, carbon monoxide and NMVOC."
+    emissions_waste:
+      title: Greenhouse gas emissions Waste (CO<sub>2</sub> eq)
+      short_description:
+      description: "Non-energetic greenhouse gas emissions of waste management."
+    emissions_lulucf:
+      title: Greenhouse gas emissions LULUCF (CO<sub>2</sub> eq)
+      short_description:
+      description: "Greenhouse gas emissions and removals of land use, land-use change and forestry (LULUCF). CO<sub>2</sub> is negative when more CO<sub>2</sub> is removed than emitted."
     direct_emissions_per_category:
       title: Direct total GHG emissions per category (future)
       short_description:
@@ -30,33 +62,6 @@ en:
         is currently in development. Read more in the
         <a href="https://docs.energytransitionmodel.com/main/direct-emissions"
         target="_blank">documentation</a>.
-    emissions_agriculture:
-      title: Greenhouse gas emissions Agriculture (CO<sub>2</sub> eq)
-      short_description:
-      description: "Emissions from agricultural activities can originate from manure,
-      soil cultivation, energy usage or fermentation."
-    emissions_built_environment:
-      title: Greenhouse gas emissions Built Environment (CO<sub>2</sub> eq)
-      short_description:
-      description: "Emissions from the built environment are the result of heating, cooling,
-      lichting, appliances and cooking."
-    emissions_industry_energy:
-      title: Greenhouse gas emissions Industry and Energy (CO<sub>2</sub> eq)
-      short_description:
-      description: "Emissions from the industry and energy sector are a product of chemical
-      processes, energy usage, energy production, waste management or other processes depending on
-      the type of industry."
-    emissions_transport:
-      title: Greenhouse gas emissions Transport (CO<sub>2</sub> eq)
-      short_description:
-      description: "Emissions from transport are the result of freight transport, passenger transport,
-      aviation or public transport. Apart from energetic CO<sub>2</sub> emissions there are also non-energetic
-      CO<sub>2</sub> emissions as a result of transport. This includes the emissions of international transport
-      if you have allocted them to your scenario."
-    emissions_indirect:
-      title: Indirect and delayed CO<sub>2</sub> emissions
-      short_description:
-      description:
     direct_emissions_per_sector:
       title: Direct total GHG emissions per sector (beta)
       short_description:

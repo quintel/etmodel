@@ -6,7 +6,7 @@
   show_at_first:
   is_target_line: false
   target_line_position:
-  gquery: emissions_energetic_all_co2
+  gquery: energetic_all_co2_for_emissions_overview_chart
   is_1990: false
   dependent_on:
   output_element_key: emissions_overview
@@ -18,23 +18,11 @@
   show_at_first:
   is_target_line: false
   target_line_position:
-  gquery: emissions_energetic_all_other_ghg
+  gquery: energetic_all_ghg_for_emissions_overview_chart
   is_1990: false
   dependent_on:
   output_element_key: emissions_overview
   key: energetic_all_ghg_emissions_overview
-- label: non_energetic_all_ghg
-  color: "#3c6382"
-  order_by: 4
-  group:
-  show_at_first:
-  is_target_line: false
-  target_line_position:
-  gquery: emissions_non_energetic_all_other_ghg
-  is_1990: false
-  dependent_on:
-  output_element_key: emissions_overview
-  key: non_energetic_all_ghg_emissions_overview
 - label: non_energetic_all_co2
   color: "#e58e26"
   order_by: 3
@@ -42,31 +30,31 @@
   show_at_first:
   is_target_line: false
   target_line_position:
-  gquery: emissions_non_energetic_all_co2
+  gquery: non_energetic_all_co2_for_emissions_overview_chart
   is_1990: false
   dependent_on:
   output_element_key: emissions_overview
   key: non_energetic_all_co2_emissions_overview
-- label: indirect_co2
-  color: "#78e08f"
-  order_by: 6
+- label: non_energetic_all_ghg
+  color: "#3c6382"
+  order_by: 4
   group:
   show_at_first:
   is_target_line: false
   target_line_position:
-  gquery: emissions_indirect_co2
+  gquery: non_energetic_all_ghg_for_emissions_overview_chart
   is_1990: false
   dependent_on:
   output_element_key: emissions_overview
-  key: indirect_co2_emissions_overview
+  key: non_energetic_all_ghg_emissions_overview
 - label: delayed_co2
-  color: "#38ada9"
+  color: "#78e08f"
   order_by: 5
   group:
   show_at_first:
   is_target_line: false
   target_line_position:
-  gquery: emissions_delayed_emitted_co2
+  gquery: delayed_co2_for_emissions_overview_chart
   is_1990: false
   dependent_on:
   output_element_key: emissions_overview

@@ -1,6 +1,6 @@
 ---
 - under_construction: false
-  unit: T
+  unit: MT
   percentage: false
   group: emissions
   show_point_label: false
@@ -12,7 +12,7 @@
   requires_merit_order: false
   output_element_type_name: vertical_stacked_bar
 - under_construction: false
-  unit: T
+  unit: MT
   percentage: false
   group: emissions
   show_point_label: false
@@ -24,7 +24,7 @@
   requires_merit_order: false
   output_element_type_name: vertical_stacked_bar
 - under_construction: false
-  unit: T
+  unit: MT
   percentage: false
   group: emissions
   show_point_label: false
@@ -36,19 +36,31 @@
   requires_merit_order: false
   output_element_type_name: vertical_stacked_bar
 - under_construction: false
-  unit: T
+  unit: MT
   percentage: false
   group: emissions
   show_point_label: false
   growth_chart: false
-  key: emissions_industry_energy
+  key: emissions_industry
   max_axis_value:
   min_axis_value:
   hidden: false
   requires_merit_order: false
   output_element_type_name: vertical_stacked_bar
 - under_construction: false
-  unit: T
+  unit: MT
+  percentage: false
+  group: emissions
+  show_point_label: false
+  growth_chart: false
+  key: emissions_energy
+  max_axis_value:
+  min_axis_value:
+  hidden: false
+  requires_merit_order: false
+  output_element_type_name: vertical_stacked_bar
+- under_construction: false
+  unit: MT
   percentage: false
   group: emissions
   show_point_label: false
@@ -60,12 +72,36 @@
   requires_merit_order: false
   output_element_type_name: vertical_stacked_bar
 - under_construction: false
-  unit: T
+  unit: MT
   percentage: false
   group: emissions
   show_point_label: false
   growth_chart: false
-  key: emissions_indirect
+  key: emissions_other
+  max_axis_value:
+  min_axis_value:
+  hidden: false
+  requires_merit_order: false
+  output_element_type_name: vertical_stacked_bar
+- under_construction: false
+  unit: MT
+  percentage: false
+  group: emissions
+  show_point_label: false
+  growth_chart: false
+  key: emissions_waste
+  max_axis_value:
+  min_axis_value:
+  hidden: false
+  requires_merit_order: false
+  output_element_type_name: vertical_stacked_bar
+- under_construction: false
+  unit: MT
+  percentage: false
+  group: emissions
+  show_point_label: false
+  growth_chart: false
+  key: emissions_lulucf
   max_axis_value:
   min_axis_value:
   hidden: false

@@ -107,6 +107,42 @@
   dependent_on:
   output_element_key: user_profiles
   key: transport_e_planes_user_profiles
+- label: transport_e_passenger_trains
+  color: lightgreen
+  order_by: 130
+  group: transport_curves
+  show_at_first:
+  is_target_line:
+  target_line_position:
+  gquery: transport_e_passenger_trains_curve
+  is_1990:
+  dependent_on:
+  output_element_key: user_profiles
+  key: transport_e_passenger_trains_user_profiles
+- label: transport_e_freight_trains
+  color: lightgreen
+  order_by: 135
+  group: transport_curves
+  show_at_first:
+  is_target_line:
+  target_line_position:
+  gquery: transport_e_freight_trains_curve
+  is_1990:
+  dependent_on:
+  output_element_key: user_profiles
+  key: transport_e_freight_trains_user_profiles
+- label: transport_e_bikes
+  color: lightgreen
+  order_by: 140
+  group: transport_curves
+  show_at_first:
+  is_target_line:
+  target_line_position:
+  gquery: transport_e_bikes_curve
+  is_1990:
+  dependent_on:
+  output_element_key: user_profiles
+  key: transport_e_bikes_user_profiles
 - label: industry_ict_electricity
   color: lightgreen
   order_by: 200

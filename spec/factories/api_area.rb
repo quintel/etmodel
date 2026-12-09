@@ -1,8 +1,8 @@
 FactoryBot.define do
   factory :api_area, class: Engine::Area do
-    area { 'nl' }
-    area_code { 'nl' }
-    analysis_year { 2015 }
+    area { 'nl2023' }
+    area_code { 'nl2023' }
+    analysis_year { 2023 }
     group { 'country' }
   end
 end

@@ -23,7 +23,6 @@ class @AppView extends Backbone.View
 
     @api = new ApiGateway
       api_path:           globals.ete_url
-      api_proxy_path:     globals.api_proxy_url
       scenario_id:        globals.api_session_id
       beforeLoading:      @showLoading
       afterLoading:       @hideLoading

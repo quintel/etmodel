@@ -14,10 +14,6 @@ collections_url: http://localhost:3005
 version: <%= ENV.fetch('VERSION_TAG', 'latest') %>
 release: <%= Rails.root.join('RELEASE').read.strip %>
 
-# This sets the url we use as API proxy. The proxying is handled by nginx or a local rack-based
-# proxy. This is a legacy feature used by ETPlugin and will not be supported long-term.
-api_proxy_url: /ete_proxy
-
 # Base url for partners api. This is used to retrieve the partner names and such that are visible in
 # the footer.
 partners_url: https://beta.energytransitionmodel.com

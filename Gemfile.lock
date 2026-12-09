@@ -274,10 +274,6 @@ GEM
       tilt
     hashdiff (1.2.1)
     http_accept_language (2.1.1)
-    httparty (0.24.2)
-      csv
-      mini_mime (>= 1.0.0)
-      multi_xml (>= 0.5.2)
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
     i18n-js (3.9.2)
@@ -350,8 +346,6 @@ GEM
     minitest (6.1.0)
       drb (~> 2.0)
       prism (>= 1.5, < 3)
-    multi_xml (0.8.1)
-      bigdecimal (>= 3.1, < 5)
     mysql2 (0.5.7)
       bigdecimal
     net-http (0.9.1)
@@ -660,6 +654,7 @@ DEPENDENCIES
   capybara (~> 3.40)
   coffee-rails
   config
+  csv
   database_cleaner
   discard
   dry-initializer
@@ -671,7 +666,6 @@ DEPENDENCIES
   font-awesome-rails
   haml (~> 5.0)
   http_accept_language
-  httparty
   i18n-js (~> 3)
   identity!
   inline_svg

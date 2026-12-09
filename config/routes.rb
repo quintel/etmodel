@@ -76,10 +76,6 @@ Rails.application.routes.draw do
 
   get '/input_elements/by_slide' => 'input_elements#by_slide'
 
-  # API proxy
-  match '/ete(/*url)',       to: 'api_proxy#default', via: :all
-  match '/ete_proxy(/*url)', to: 'api_proxy#default', via: :all
-
   # Misc pages
   put '/set_locale(/:locale)' => 'pages#set_locale', as: :set_locale
   get '/unsupported-browser' => 'pages#unsupported_browser', as: :unsupported_browser

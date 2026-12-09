@@ -1,13 +1,12 @@
 class APIPassthruController < ApplicationController
   before_action :set_cors_headers
 
-  # Receives a GET request intended for ETEngine and redirects the browser to the address
-  # with their access token in the query string.
+  # Receives a GET request intended for ETEngine and redirects the browser to the address.
+  # ETEngine reads the shared session cookie, which the browser sends with the redirected request.
   def passthru
     response.set_header('Cache-Control', 'no-cache, no-store, max-age=0, must-revalidate')
     url = URI.parse(Settings.ete_url)
     url.path = "/api/v3/scenarios/#{params[:id]}/#{params[:rest]}"
-    url.query = { access_token: session_access_token }.to_query if session_access_token
 
     track_csv_download
 

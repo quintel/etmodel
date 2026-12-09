@@ -35,11 +35,11 @@ RSpec.describe 'APIPassthru', type: :request do
 
       before { allow(Identity::TokenDecoder).to receive(:decode).and_return(claims) }
 
-      it 'redirects carrying the cookie JWT as the access token' do
+      it 'redirects to the same Engine endpoint as for guests' do
         get('/passthru/123/abc', headers: { 'Cookie' => 'etm_session=raw.jwt' })
 
         expect(response).to redirect_to(
-          "#{Settings.ete_url}/api/v3/scenarios/123/abc?access_token=raw.jwt"
+          "#{Settings.ete_url}/api/v3/scenarios/123/abc"
         )
       end
     end

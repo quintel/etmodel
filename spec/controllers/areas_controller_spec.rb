@@ -6,7 +6,7 @@ describe AreasController do
   describe 'on GET index' do
     before do
       allow(Engine::Area).to receive(:all).and_return([
-        FactoryBot.build(:api_area, area: 'nl', area_code: 'nl'),
+        FactoryBot.build(:api_area, area: 'nl2023', area_code: 'nl2023'),
         FactoryBot.build(:api_area, area: 'be', area_code: 'be')
       ])
     end
@@ -28,7 +28,7 @@ describe AreasController do
       end
 
       it 'has the area code' do
-        expect(json[0]['id']).to eq('nl')
+        expect(json[0]['id']).to eq('nl2023')
       end
 
       it 'has the translated area names' do
@@ -45,18 +45,18 @@ describe AreasController do
   end
 
   describe 'on GET show' do
-    let(:response) { get(:show, params: { id: 'nl' }) }
+    let(:response) { get(:show, params: { id: 'nl2023' }) }
     let(:json) { JSON.parse(response.body) }
 
     before do
-      allow(Engine::Area).to receive(:find_by_country_memoized).with('nl').and_return(area)
+      allow(Engine::Area).to receive(:find_by_country_memoized).with('nl2023').and_return(area)
     end
 
     context 'when the area has a flag' do
-      let(:area) { FactoryBot.build(:api_area, area: 'nl', area_code: 'nl') }
+      let(:area) { FactoryBot.build(:api_area, area: 'nl2023', area_code: 'nl2023') }
 
       it 'has the area code' do
-        expect(json['id']).to eq('nl')
+        expect(json['id']).to eq('nl2023')
       end
 
       it 'has the translated area names' do

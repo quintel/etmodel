@@ -35,15 +35,3 @@
   dependent_on:
   output_element_key: emissions_other
   key: indirect_co2_emissions_other
-- label: non_energetic_other_other_ghg
-  color: "#3c6382"
-  order_by: 4
-  group:
-  show_at_first:
-  is_target_line: false
-  target_line_position:
-  gquery: non_energetic_other_other_ghg_for_emissions_other_chart
-  is_1990: false
-  dependent_on:
-  output_element_key: emissions_other
-  key: non_energetic_other_other_ghg_emissions_other

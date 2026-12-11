@@ -1,0 +1,37 @@
+---
+- label: energetic_other_co2
+  color: "#aaa69d"
+  order_by: 1
+  group:
+  show_at_first:
+  is_target_line: false
+  target_line_position:
+  gquery: energetic_other_co2_for_emissions_other_chart
+  is_1990: false
+  dependent_on:
+  output_element_key: emissions_other
+  key: energetic_other_co2_emissions_other
+- label: energetic_other_other_ghg
+  color: "#e55039"
+  order_by: 2
+  group:
+  show_at_first:
+  is_target_line: false
+  target_line_position:
+  gquery: energetic_other_other_ghg_for_emissions_other_chart
+  is_1990: false
+  dependent_on:
+  output_element_key: emissions_other
+  key: energetic_other_other_ghg_emissions_other
+- label: indirect_co2
+  color: "#78e08f"
+  order_by: 3
+  group:
+  show_at_first:
+  is_target_line: false
+  target_line_position:
+  gquery: indirect_co2_for_emissions_other_chart
+  is_1990: false
+  dependent_on:
+  output_element_key: emissions_other
+  key: indirect_co2_emissions_other

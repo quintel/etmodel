@@ -1,38 +1,49 @@
 ---
-- label: energetic_built_environment_co2
-  color: "#aaa69d"
+- label: households_co2
+  color: "#84817a"
   order_by: 1
   group:
   show_at_first:
   is_target_line: false
   target_line_position:
-  gquery: co2_sheet_buildings_households_total_co2_emissions_energetic
+  gquery: households_co2_for_emissions_built_environment_chart
   is_1990: false
   dependent_on:
   output_element_key: emissions_built_environment
-  key: energetic_built_environment_co2_emissions_build_environment
-- label: households_ghg
-  color: "#3c6382"
+  key: households_co2_emissions_built_environment
+- label: buildings_co2
+  color: "#aaa69d"
   order_by: 2
   group:
   show_at_first:
   is_target_line: false
   target_line_position:
-  gquery: emissions_energetic_households_other_ghg
+  gquery: buildings_co2_for_emissions_built_environment_chart
+  is_1990: false
+  dependent_on:
+  output_element_key: emissions_built_environment
+  key: buildings_co2_emissions_built_environment
+- label: households_ghg
+  color: "#3c6382"
+  order_by: 3
+  group:
+  show_at_first:
+  is_target_line: false
+  target_line_position:
+  gquery: households_ghg_for_emissions_built_environment_chart
   is_1990: false
   dependent_on:
   output_element_key: emissions_built_environment
   key: households_ghg_emissions_built_environment
 - label: buildings_ghg
   color: "#60a3bc"
-  order_by: 3
+  order_by: 4
   group:
   show_at_first:
   is_target_line: false
   target_line_position:
-  gquery: emissions_energetic_buildings_other_ghg
+  gquery: buildings_ghg_for_emissions_built_environment_chart
   is_1990: false
   dependent_on:
   output_element_key: emissions_built_environment
   key: buildings_ghg_emissions_built_environment
-

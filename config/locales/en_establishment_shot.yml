@@ -16,8 +16,8 @@ en:
     charts:
       bar_chart: "Greenhouse gas emissions"
       bar_chart_non_energy: "Total greenhouse gas emissions"
-      co2_sheet_agriculture_total_emissions: Agriculture
-      co2_sheet_industry_energy_other_total_emissions: Industry, Energy & Other
+      co2_sheet_agriculture_total_emissions: Agriculture & LULUCF
+      co2_sheet_industry_energy_other_total_emissions: Industry, Energy, Waste & Other
       co2_sheet_transport_total_emissions: Transport & Mobility
       co2_sheet_buildings_households_total_emissions: Built environment
     legend:
@@ -26,8 +26,8 @@ en:
       co2_sheet_renewability_percentage: "% Renewability"
       co2_sheet_buildings_households_total_emissions: Built environment
       co2_sheet_transport_total_emissions: Transport & Mobility
-      co2_sheet_industry_energy_other_total_emissions: Industry, Energy & Other
-      co2_sheet_agriculture_total_emissions: Agriculture
+      co2_sheet_industry_energy_other_total_emissions: Industry, Energy, Waste & Other
+      co2_sheet_agriculture_total_emissions: Agriculture & LULUCF
       co2_sheet_buildings_households_space_heating_cooling_co2_emissions: Heating & cooling
       co2_sheet_buildings_households_hot_water_co2_emissions: Hot water
       co2_sheet_buildings_households_cooking_co2_emissions: Cooking
@@ -39,17 +39,14 @@ en:
       co2_sheet_transport_total_public_transport_co2_emissions: Public transport
       co2_sheet_transport_total_international_transport_co2_emission: International transport
       co2_sheet_transport_other_ghg_emissions: Other emissions
-      co2_sheet_industry_chemical_all_emissions: Chemical industry
-      co2_sheet_industry_waste_management_all_emissions: Waste management
+      co2_sheet_industry_chemical_all_emissions: Chemicals
+      co2_sheet_industry_waste_management_all_emissions: Waste
       co2_sheet_industry_energy_sector_all_emissions: Energy sector
       co2_sheet_industry_other_all_emissions: Other industry
       co2_sheet_agriculture_energy_all_emissions: Energy use
-      co2_sheet_agriculture_manure_all_emissions: Manure
-      co2_sheet_agriculture_fermentation_other_ghg: Fermentation
-      co2_sheet_agriculture_soil_cultivation_all_emissions: Soil cultivation
-      co2_sheet_agriculture_other_ghg_other: Other emissions
-      co2_sheet_indirect_delayed_emissions: Indirect & delayed emissions
-      co2_sheet_industry_metal_co2_emissions: Metal industry
-      co2_sheet_industry_food_co2_emissions: Food industry
-      co2_sheet_industry_paper_co2_emissions: Paper industry
-      co2_sheet_other_sector_co2_emissions: Other sector
+      co2_sheet_agriculture_manure_fertilizers_soil: Manure, fertilizer & soil
+      co2_sheet_agriculture_lulucf: LULUCF
+      co2_sheet_delayed_emissions: Delayed emissions
+      co2_sheet_industry_metal_co2_emissions: Metals
+      co2_sheet_industry_food_paper_all_emissions: Food & paper
+      co2_sheet_other_sector_all_emissions: Other sector

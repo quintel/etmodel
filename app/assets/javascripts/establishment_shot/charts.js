@@ -27,16 +27,13 @@ EstablishmentShot.Charts = (function () {
                 '#f6b93b',
                 '#e55039',
                 '#3c6382',
-                '#079992',
                 '#b8e994',
                 '#8d6e63'
             ],
             [
                 '#e55039',
-                '#8d6e63',
-                '#079992',
                 '#b8e994',
-                '#aaa69d'
+                '#6a994e'
             ],
             [
                 '#60a3bc',
@@ -55,22 +52,19 @@ EstablishmentShot.Charts = (function () {
                 { key: 'co2_sheet_buildings_households_appliances_light_co2_emissions' },
                 { key: 'co2_sheet_buildings_households_other_emissions' }
             ],
-            [   { key: 'co2_sheet_other_sector_co2_emissions' },
+            [   { key: 'co2_sheet_other_sector_all_emissions' },
                 { key: 'co2_sheet_industry_chemical_all_emissions' },
                 { key: 'co2_sheet_industry_waste_management_all_emissions' },
                 { key: 'co2_sheet_industry_energy_sector_all_emissions' },
                 { key: 'co2_sheet_industry_metal_co2_emissions' },
-                { key: 'co2_sheet_industry_food_co2_emissions' },
-                { key: 'co2_sheet_industry_paper_co2_emissions' },
+                { key: 'co2_sheet_industry_food_paper_all_emissions' },
                 { key: 'co2_sheet_industry_other_all_emissions' }
 
             ],
             [
                 { key: 'co2_sheet_agriculture_energy_all_emissions' },
-                { key: 'co2_sheet_agriculture_manure_all_emissions' },
-                { key: 'co2_sheet_agriculture_fermentation_other_ghg' },
-                { key: 'co2_sheet_agriculture_soil_cultivation_all_emissions' },
-                { key: 'co2_sheet_agriculture_other_ghg_other' }
+                { key: 'co2_sheet_agriculture_manure_fertilizers_soil' },
+                { key: 'co2_sheet_agriculture_lulucf' }
             ],
             [
                 { key: 'co2_sheet_transport_total_domestic_aviation_co2_emissions' },
@@ -95,8 +89,8 @@ EstablishmentShot.Charts = (function () {
                 { key: 'co2_sheet_buildings_households_total_emissions',
                   title: 'co2_sheet_buildings_households_total_emissions',
                   fa_icon: '\uf015' },
-                { key: 'co2_sheet_indirect_delayed_emissions',
-                  title: 'co2_sheet_indirect_delayed_emissions',
+                { key: 'co2_sheet_delayed_emissions',
+                  title: 'co2_sheet_delayed_emissions',
                   fa_icon: '\uf016' }
             ],
             title: "bar_chart"

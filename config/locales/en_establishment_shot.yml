@@ -4,7 +4,8 @@ en:
     created_by_html: "Created with <a href='/'>energytransitionmodel.com</a>"
     header_html: "Greenhouse gas footprint of %{area}"
     footer_text_html:
-      '* Energy use is expressed in joule (J). Greenhouse gas emissions are expressed in tonne (T) (CO<sub>2</sub> equivalent). More information about
+      '* Energy use is expressed in joule (J). Greenhouse gas emissions are expressed in tonne (T)
+      (CO<sub>2</sub> equivalent). Emissions resulting from LULUCF are excluded. More information about
       this sheet can be found in the <a href="https://docs.energytransitionmodel.com/main/emissions-footprint">ETM documentation</a>.'
     show: 'Show'
     hide: 'Hide'
@@ -16,7 +17,7 @@ en:
     charts:
       bar_chart: "Greenhouse gas emissions"
       bar_chart_non_energy: "Total greenhouse gas emissions"
-      co2_sheet_agriculture_total_emissions: Agriculture & LULUCF
+      co2_sheet_agriculture_total_emissions: Agriculture
       co2_sheet_industry_energy_other_total_emissions: Industry, Energy, Waste & Other
       co2_sheet_transport_total_emissions: Transport & Mobility
       co2_sheet_buildings_households_total_emissions: Built environment
@@ -27,7 +28,7 @@ en:
       co2_sheet_buildings_households_total_emissions: Built environment
       co2_sheet_transport_total_emissions: Transport & Mobility
       co2_sheet_industry_energy_other_total_emissions: Industry, Energy, Waste & Other
-      co2_sheet_agriculture_total_emissions: Agriculture & LULUCF
+      co2_sheet_agriculture_total_emissions: Agriculture
       co2_sheet_buildings_households_space_heating_cooling_co2_emissions: Heating & cooling
       co2_sheet_buildings_households_hot_water_co2_emissions: Hot water
       co2_sheet_buildings_households_cooking_co2_emissions: Cooking
@@ -45,7 +46,6 @@ en:
       co2_sheet_industry_other_all_emissions: Other industry
       co2_sheet_agriculture_energy_all_emissions: Energy use
       co2_sheet_agriculture_manure_fertilizers_soil: Manure, fertilizer & soil
-      co2_sheet_agriculture_lulucf: LULUCF
       co2_sheet_delayed_emissions: Delayed emissions
       co2_sheet_industry_metal_co2_emissions: Metals
       co2_sheet_industry_food_paper_all_emissions: Food & paper

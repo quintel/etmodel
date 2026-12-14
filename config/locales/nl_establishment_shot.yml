@@ -4,7 +4,7 @@ nl:
     created_by_html: "Gemaakt met <a href='/'>energietransitiemodel.nl</a>"
     header_html: "Broeikasgas-voetafdruk van %{area}"
     footer_text_html:
-      '* Energiegebruik wordt uitgedrukt in joule (J). Uitstoot van broeikasgassen wordt uitgedrukt in ton (T) (CO<sub>2</sub>-equivalent). Kijk voor meer informatie over deze voetafdruk in de <a href="https://docs.energytransitionmodel.com/main/emissions-footprint">ETM-documentatie</a>.'
+      '* Energiegebruik wordt uitgedrukt in joule (J). Uitstoot van broeikasgassen wordt uitgedrukt in ton (T) (CO<sub>2</sub>-equivalent). Emissies van LULUCF zijn niet meegenomen. Kijk voor meer informatie over deze voetafdruk in de <a href="https://docs.energytransitionmodel.com/main/emissions-footprint">ETM-documentatie</a>.'
     show: 'Toon'
     hide: 'Verberg'
     toggle_non_energy: ' andere non-energetische broeikasgassen uit '
@@ -15,7 +15,7 @@ nl:
     charts:
       bar_chart: "Broeikasgasemissies"
       bar_chart_non_energy: "Totale uitstoot broeikasgassen"
-      co2_sheet_agriculture_total_emissions: Landbouw & LULUCF
+      co2_sheet_agriculture_total_emissions: Landbouw
       co2_sheet_industry_energy_other_total_emissions: Industrie, Energie, Afval & Overig
       co2_sheet_transport_total_emissions: Transport & Mobiliteit
       co2_sheet_buildings_households_total_emissions: Gebouwde omgeving
@@ -25,7 +25,7 @@ nl:
       co2_sheet_buildings_households_total_emissions: Gebouwde omgeving
       co2_sheet_transport_total_emissions: Transport & Mobiliteit
       co2_sheet_industry_energy_other_total_emissions: Industrie, Energie, Afval & Overig
-      co2_sheet_agriculture_total_emissions: Landbouw & LULUCF
+      co2_sheet_agriculture_total_emissions: Landbouw
       co2_sheet_buildings_households_space_heating_cooling_co2_emissions: Verwarming & koeling
       co2_sheet_buildings_households_hot_water_co2_emissions: Warm water
       co2_sheet_buildings_households_cooking_co2_emissions: Koken
@@ -43,7 +43,6 @@ nl:
       co2_sheet_industry_other_all_emissions: Overige industrie
       co2_sheet_agriculture_energy_all_emissions: Energiegebruik
       co2_sheet_agriculture_manure_fertilizers_soil: Mest, kunstmest & bodem
-      co2_sheet_agriculture_lulucf: LULUCF
       co2_sheet_delayed_emissions: Uitgestelde emissies
       co2_sheet_industry_metal_co2_emissions: Metaal
       co2_sheet_industry_food_paper_all_emissions: Voedsel & papier

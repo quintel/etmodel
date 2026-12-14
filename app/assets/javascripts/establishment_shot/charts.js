@@ -32,8 +32,7 @@ EstablishmentShot.Charts = (function () {
             ],
             [
                 '#e55039',
-                '#b8e994',
-                '#6a994e'
+                '#b8e994'
             ],
             [
                 '#60a3bc',
@@ -63,8 +62,7 @@ EstablishmentShot.Charts = (function () {
             ],
             [
                 { key: 'co2_sheet_agriculture_energy_all_emissions' },
-                { key: 'co2_sheet_agriculture_manure_fertilizers_soil' },
-                { key: 'co2_sheet_agriculture_lulucf' }
+                { key: 'co2_sheet_agriculture_manure_fertilizers_soil' }
             ],
             [
                 { key: 'co2_sheet_transport_total_domestic_aviation_co2_emissions' },

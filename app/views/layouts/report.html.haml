@@ -28,6 +28,3 @@
         App.settings.set(globals.settings, { silent: true });
         App.bootstrap();
       });
-
-    - if Rails.env.production?
-      = render 'layouts/etm/ga' unless Settings.standalone

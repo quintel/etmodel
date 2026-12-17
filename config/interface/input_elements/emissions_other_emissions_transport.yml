@@ -1,7 +1,19 @@
 ---
-- key: change_in_energetic_emissions_other_ghg_transport
-  interface_group: energetic_emissions_other_ghg 
-  step_value: 1.0
-  unit: "%"
-  position: 1
+- key: emissions_transport_non_specified_energetic_other_ghg
+  interface_group: energetic_emissions_other_ghg
+  step_value: 0.1
+  unit: kT
+  position: 10
+  slide_key: other_emissions_transport
+- key: emissions_bunkers_international_aviation_energetic_other_ghg
+  interface_group: energetic_emissions_other_ghg
+  step_value: 0.1
+  unit: kT
+  position: 20
+  slide_key: other_emissions_transport
+- key: emissions_bunkers_international_navigation_energetic_other_ghg
+  interface_group: energetic_emissions_other_ghg
+  step_value: 0.1
+  unit: kT
+  position: 30
   slide_key: other_emissions_transport

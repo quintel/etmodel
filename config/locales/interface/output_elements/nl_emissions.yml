@@ -4,7 +4,39 @@ nl:
     emissions_overview:
       title: Totale broeikasgasemissies (CO<sub>2</sub>-eq)
       short_description:
-      description: "Overview of total emissions attributed"
+      description: "Totale broeikasgasemissies van alle sectoren, opgesplitst in energetische en niet-energetische CO<sub>2</sub> en overige broeikasgassen, en indirecte CO<sub>2</sub>-emissies. Inclusief LULUCF en internationaal transport."
+    emissions_agriculture:
+      title: Broeikasgasemissies Landbouw (CO<sub>2</sub>-eq)
+      short_description:
+      description: "Broeikasgasemissies van de landbouw door energiegebruik, bijvoorbeeld van machines en kassen, en door niet-energetische processen, zoals landbouwdieren, mest, landbewerking en het gebruik van kalk."
+    emissions_built_environment:
+      title: Broeikasgasemissies Gebouwde Omgeving (CO<sub>2</sub>-eq)
+      short_description:
+      description: "Broeikasgasemissies van huishoudens en gebouwen door energiegebruik, zoals verwarming, koeling, verlichting, apparaten en koken."
+    emissions_industry:
+      title: Broeikasgasemissies Industrie (CO<sub>2</sub>-eq)
+      short_description:
+      description: "Broeikasgasemissies van de industrie door energiegebruik en door niet-energetische processen, zoals het gebruik van grondstoffen in de chemische industrie of de productie van staal en aluminium."
+    emissions_energy:
+      title: Broeikasgasemissies Energie (CO<sub>2</sub>-eq)
+      short_description:
+      description: "Broeikasgasemissies van de energiesector door de productie van elektriciteit, warmte, brandstoffen, waterstof en methanol, vluchtige emissies en CCUS. Niet-energetische CO<sub>2</sub> bevat de uitgestelde CO<sub>2</sub>-emissies van 'Overig gebruik' van afgevangen CO<sub>2</sub>."
+    emissions_transport:
+      title: Broeikasgasemissies Transport (CO<sub>2</sub>-eq)
+      short_description:
+      description: "Broeikasgasemissies van nationaal transport en van internationale luchtvaart en scheepvaart."
+    emissions_other:
+      title: Broeikasgasemissies Overig (CO<sub>2</sub>-eq)
+      short_description:
+      description: "Broeikasgasemissies van overige sectoren en overig transport, en indirecte CO<sub>2</sub>-emissies door de oxidatie van methaan, koolmonoxide en NMVOS in de atmosfeer."
+    emissions_waste:
+      title: Broeikasgasemissies Afval (CO<sub>2</sub>-eq)
+      short_description:
+      description: "Niet-energetische broeikasgasemissies van afvalbeheer."
+    emissions_lulucf:
+      title: Broeikasgasemissies LULUCF (CO<sub>2</sub>-eq)
+      short_description:
+      description: "Broeikasgasemissies en -vastlegging door landgebruik, veranderingen in landgebruik en bosbouw (LULUCF). CO<sub>2</sub> is negatief als er meer CO<sub>2</sub> wordt vastgelegd dan uitgestoten."
     direct_emissions_per_category:
       title: Directe totale broeikasgasemissies per categorie (toekomst)
       short_description:
@@ -30,32 +62,6 @@ nl:
         is momenteel in ontwikkeling. Lees meer in de
         <a href="https://docs.energytransitionmodel.com/main/direct-emissions"
         target="_blank">documentatie</a>.
-    emissions_agriculture:
-      title: Broeikasgasemissies Landbouw (CO<sub>2</sub>-eq)
-      short_description:
-      description: "Emissies uit de landbouw kunnen ontstaan
-      door het gebruik van (kunst)mest, landbewerking, energieverbruik of fermentatie."
-    emissions_built_environment:
-      title: Broeikasgasemissies Gebouwde Omgeving (CO<sub>2</sub>-eq)
-      short_description:
-      description: "Emissies uit de gebouwde omgeving ontstaan door verwarming, koeling,
-      verlichting, apparaten of koken."
-    emissions_industry_energy:
-      title: Broeikasgasemissies Industrie en Energie (CO<sub>2</sub>-eq)
-      short_description:
-      description: "Emissies uit de industrie en energiesector ontstaan door chemische processen,
-      energieverbruik, energieproductie, afvalverwerking of andere processen afhankelijk van de specifieke
-      industrie."
-    emissions_transport:
-      title: Broeikasgasemissies Transport (CO<sub>2</sub>-eq)
-      short_description:
-      description: "Emissies uit transport is een gevolg van vrachtvervoer, privévervoer,
-      de luchtvaart of openbaar vervoer. Dit is inclusief de emissies van internationaal
-      transport, als je die aan je scenario gealloceerd hebt."
-    emissions_indirect:
-      title: Indirecte en uitgestelde CO<sub>2</sub>-emissies
-      short_description:
-      description:
     direct_emissions_per_sector:
       title: Directe totale broeikasgasemissies per sector (beta)
       short_description:

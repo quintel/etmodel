@@ -1,25 +1,49 @@
 ---
-- label: energetic_transport_co2
+- label: national_transport_co2
   color: "#aaa69d"
   order_by: 1
   group:
   show_at_first:
   is_target_line: false
   target_line_position:
-  gquery: co2_sheet_transport_total_co2_emissions_energetic
+  gquery: national_transport_co2_for_emissions_transport_chart
   is_1990: false
   dependent_on:
   output_element_key: emissions_transport
-  key: energetic_transport_co2_emissions_transport
-- label: energetic_transport_other_ghg
-  color: "#3c6382"
+  key: national_transport_co2_emissions_transport
+- label: national_transport_other_ghg
+  color: "#e55039"
   order_by: 2
   group:
   show_at_first:
   is_target_line: false
   target_line_position:
-  gquery: co2_sheet_transport_other_ghg_emissions
+  gquery: national_transport_other_ghg_for_emissions_transport_chart
   is_1990: false
   dependent_on:
   output_element_key: emissions_transport
-  key: energetic_transport_other_ghg_emissions_transport
+  key: national_transport_other_ghg_emissions_transport
+- label: international_transport_co2
+  color: "#84817a"
+  order_by: 3
+  group:
+  show_at_first:
+  is_target_line: false
+  target_line_position:
+  gquery: international_transport_co2_for_emissions_transport_chart
+  is_1990: false
+  dependent_on:
+  output_element_key: emissions_transport
+  key: international_transport_co2_emissions_transport
+- label: international_transport_other_ghg
+  color: "#b71540"
+  order_by: 4
+  group:
+  show_at_first:
+  is_target_line: false
+  target_line_position:
+  gquery: international_transport_other_ghg_for_emissions_transport_chart
+  is_1990: false
+  dependent_on:
+  output_element_key: emissions_transport
+  key: international_transport_other_ghg_emissions_transport

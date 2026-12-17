@@ -55,7 +55,7 @@ EstablishmentShot.Charts = (function () {
                 { key: 'co2_sheet_industry_chemical_all_emissions' },
                 { key: 'co2_sheet_industry_waste_management_all_emissions' },
                 { key: 'co2_sheet_industry_energy_sector_all_emissions' },
-                { key: 'co2_sheet_industry_metal_co2_emissions' },
+                { key: 'co2_sheet_industry_metal_all_emissions' },
                 { key: 'co2_sheet_industry_food_paper_all_emissions' },
                 { key: 'co2_sheet_industry_other_all_emissions' }
 

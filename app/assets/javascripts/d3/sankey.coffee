@@ -1239,11 +1239,7 @@ D3.sankey =
       ]
 
     value: =>
-      if @gquery
-        x = if @view.use_present
-          @gquery.present_value()
-        else
-          @gquery.future_value()
+      x = @gquery.future_value() if @gquery
       if (_.isNumber(x))
         # Assume 0 for very small values below 10e-12
         if (Math.abs(x) < 1e-12)
@@ -1266,30 +1262,21 @@ D3.sankey =
     initialize: ->
       @series = @model.series
       @key = @model.get('key')
-      # ugly but simple and effective. If the chart key name ends with _2010
-      # then the chart will be identical to the corresponding 2050 chart but
-      # will be using the present values. Otherwise we can add an extra db
-      # column.
-      if @key.match(/_2010/)
-        k = @key.replace /_2010/, ''
-        @use_present = true
-      else
-        k = @key
       @node_map = {}
-      @node_list = _.map D3.sankey.charts[k].data.nodes, (n) =>
+      @node_list = _.map D3.sankey.charts[@key].data.nodes, (n) =>
         node = new D3.sankey.Node(_.extend n, view: this)
         @node_map[n.id] = node
         node
 
       @nodes_excluding_loss = _.reject @node_list, (n) -> n.id == 'loss'
 
-      @link_list = _.map D3.sankey.charts[k].data.links, (l) =>
+      @link_list = _.map D3.sankey.charts[@key].data.links, (l) =>
         new D3.sankey.Link(_.extend l, view: this)
 
       # Preprocess: For liquid_fuels, reorder each node's left_links so
       # that incoming links are stacked according to the order of nodes
       # in the previous column. This minimizes crossings for all columns.
-      if k == 'liquid_fuels'
+      if @key == 'liquid_fuels'
         # Build per-column order maps, preserving @node_list order
         column_nodes = {}
         for node in @node_list

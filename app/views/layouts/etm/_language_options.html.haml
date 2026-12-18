@@ -1,8 +1,0 @@
--# The two language choices, each in its own language, with a tick on the current one.
-- { 'en' => 'English', 'nl' => 'Nederlands' }.each do |code, name|
-  - current = I18n.locale.to_s == code
-  %li
-    %a.app-link.language-option{ href: url_for(locale: code), lang: code, class: ('current' if current), 'aria-current': ('true' if current) }
-      %span.app-name= name
-      - if current
-        %span.fa.fa-check

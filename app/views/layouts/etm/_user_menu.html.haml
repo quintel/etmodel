@@ -13,6 +13,6 @@
       %li.sep
       %li= link_to t('app_nav.account_settings'), my_etm_path('identity'), class: 'app-link'
       - if current_user.admin?
-        %li= link_to 'Admin', my_etm_path('admin'), class: 'app-link'
+        %li.admin= link_to 'Admin', my_etm_path('admin'), class: 'app-link'
       %li.sep
       %li= link_to t('header.sign_out'), sign_out_path, class: 'app-link', method: :post

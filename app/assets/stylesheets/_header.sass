@@ -2,7 +2,6 @@ $header-font-size: 0.875rem
 $header-item-padding: 0.75rem 1rem 0.625rem
 $header-item-line-height: 19px
 $header-height: 57px
-$app-nav-offset: 3px
 
 header.main-header
   align-items: center
@@ -144,22 +143,13 @@ header.main-header
 
 
 
-  .user-settings, .app-nav
+  .user-settings
     display: flex
     flex-direction: row
     flex-wrap: nowrap
     list-style: none
     margin: 0
     padding: 0
-
-  .app-nav
-    border-left: 1px solid rgba(255, 255, 255, 0.2)
-    margin-left: 0.25rem
-    margin-top: $app-nav-offset
-    padding-left: 0.5rem
-    // Compensate for the offset above, which moves each menu's .dropdown down by half as much.
-    .dropdown-menu
-      top: calc(50% + (#{$header-height} - #{$app-nav-offset}) / 2)
 
   .logo
     align-items: center
@@ -227,7 +217,7 @@ header.main-header
     &:hover
       box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.2)
 
-  .logo, .locale, .my-scenarios, .my-account, .sign-in
+  .logo, .my-scenarios, .my-account, .sign-in
     &:hover
       color: white
       text-decoration: none
@@ -235,22 +225,11 @@ header.main-header
     &:focus:not(:focus-visible)
       outline: 0
 
-    &.locale
-      font-weight: normal
-
-      .fa
-        vertical-align: middle
-        margin: 2px 5px 0 6px
-
-    #locale-button
-      display: flex
-      flex-wrap: nowrap
-
   .logo
     padding-left: 1rem
     padding-right: 1rem
 
-  .locale, .my-account
+  .my-account
     height: 100%
 
   .user-settings .dropdown-menu img
@@ -266,111 +245,6 @@ header.main-header
 
   .fa
     font-size: 16px
-
-// Dropdown containing content for Learn and Collaborate
-
-.app-nav .dropdown > button
-  padding: 0.75rem 0.675rem
-  margin: -0.4rem 0
-  &[aria-expanded="true"]
-    color: white
-
-.dropdown-menu.learn-dropdown
-  padding: 1.5rem 4rem 1.5rem 2rem
-  min-width: 160px
-  white-space: nowrap
-
-  .extras
-    margin-top: 1rem
-    padding-top: 0
-    .section
-      padding-top: 0
-    li.learn-section
-      margin-top: 0
-    a
-      color: #374151
-      font-weight: normal
-
-  strong
-    align-items: center
-    display: flex
-    font-size: 1.125rem
-    font-weight: 500
-    margin-bottom: 0.5rem
-
-    svg
-      border-radius: 4px
-      color: white
-      height: 1.25rem
-      margin-right: 0.5rem
-      padding: 0.25rem
-      width: 1.25rem
-
-  ul
-    margin: 0
-    padding: 0
-    list-style: none
-    li.learn-section
-      align-items: center
-      color: #6b7280
-      display: flex
-      font-size: 0.8125rem
-      font-weight: 500
-      margin-top: 1rem
-      padding-left: 0.25rem
-      text-transform: uppercase
-      svg
-        height: 1.25rem
-        margin-left: -2rem
-        width: 1.25rem
-        margin-right: 0.75rem
-    a
-      color: #1f2937
-      font-weight: 500
-      display: inline-flex
-      align-items: center
-      padding: 0.125rem 0.25rem
-      svg.dash
-        width: 1.25rem
-        height: 1.25rem
-        margin-left: -2rem
-        margin-right: 0.75rem
-        opacity: 0.5
-        display: none
-      svg.external
-        width: 1rem
-        height: 1rem
-        margin-left: 0.25rem
-
-  &.about, &.features, &.development
-    li.learn-section, svg.external
-      color: $landing-grey
-    strong, a svg
-      color: $landing-green
-    strong svg
-      background: $landing-green
-
-  &.about
-    left: -7rem
-    transform-origin: 12rem center
-    &::before
-      left: 9rem
-
-  &.features
-    left: -5rem
-    transform-origin: 7rem center
-    &::before
-      left: 7.5rem
-
-  &.development
-    left: -5rem
-    transform-origin: 13rem center
-    &::before
-      left: 8rem
-
-  &:not(.extras) .section
-    // Fade to white at the top so that the arrow from the dialog doesn't look out of place.
-    background-image: linear-gradient(white, transparent 2rem)
 
 // Help (?) and apps menus in the top right, replacing the About, Features and Collaborate menus.
 

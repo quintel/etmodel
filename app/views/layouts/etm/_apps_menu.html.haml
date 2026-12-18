@@ -10,7 +10,7 @@
 - apps << { name: t('app_nav.dataset_manager'), description: t('app_nav.dataset_manager_description'), url: 'https://data.energytransitionmodel.com/', icon: 'pages/home/local_global.svg' }
 
 .dropdown
-  %button#apps-button.nav-link.icon-button{ aria: { expanded: 'false', label: t('app_nav.apps') }, title: t('app_nav.apps'), data: { toggle: 'dropdown', 'dropdown-trigger': 'click' }, type: 'button' }
+  %button#apps-button.nav-link.icon-button{ aria: { expanded: 'false', label: t('app_nav.apps') }, title: t('app_nav.apps'), data: { toggle: 'dropdown' }, type: 'button' }
     %span.fa.fa-th
   .dropdown-menu.dropdown-menu-right.apps-menu{ 'aria-labelledby': 'apps-button' }
     %ul

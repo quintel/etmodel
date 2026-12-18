@@ -1,9 +1,16 @@
 -# Language switch for everyone, as an icon to the right of the apps icon.
 - language_names = { 'en' => 'English', 'nl' => 'Nederlands' }
 .dropdown
-  %button#locale-button.nav-link.icon-button{ aria: { expanded: 'false', label: "#{t('app_nav.language')}: #{language_names[I18n.locale.to_s]}" }, title: t('app_nav.language'), data: { toggle: 'dropdown', 'dropdown-trigger': 'click' }, type: 'button' }
+  %button#locale-button.nav-link.icon-button{ aria: { expanded: 'false', label: "#{t('app_nav.language')}: #{language_names[I18n.locale.to_s]}" }, title: t('app_nav.language'), data: { toggle: 'dropdown' }, type: 'button' }
     %span.fa.fa-globe
   .dropdown-menu.dropdown-menu-right.apps-menu.help-menu.language-menu{ 'aria-labelledby': 'locale-button' }
     %ul
       %li.menu-section= t('app_nav.language')
-      = render partial: 'layouts/etm/language_options'
+      -# Each language in its own language, with a tick on the current one.
+      - language_names.each do |code, name|
+        - current = I18n.locale.to_s == code
+        %li
+          %a.app-link.language-option{ href: url_for(locale: code), lang: code, class: ('current' if current), 'aria-current': ('true' if current) }
+            %span.app-name= name
+            - if current
+              %span.fa.fa-check

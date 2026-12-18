@@ -6,7 +6,7 @@
 - sections << { title: t('app_nav.about_section'), links: [{ name: t('app_nav.about_etm'), url: about_path }, { name: t('app_nav.development'), url: development_path }] }
 
 .dropdown
-  %button#help-button.nav-link.icon-button{ aria: { expanded: 'false', label: t('app_nav.help') }, title: t('app_nav.help'), data: { toggle: 'dropdown', 'dropdown-trigger': 'click' }, type: 'button' }
+  %button#help-button.nav-link.icon-button{ aria: { expanded: 'false', label: t('app_nav.help') }, title: t('app_nav.help'), data: { toggle: 'dropdown' }, type: 'button' }
     %span.fa.fa-question-circle
   .dropdown-menu.dropdown-menu-right.apps-menu.help-menu{ 'aria-labelledby': 'help-button' }
     %ul

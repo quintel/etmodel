@@ -1,0 +1,18 @@
+-# Account menu behind the name button. Replaces the old account dropdown.
+.dropdown
+  %button#my-account-button.nav-link{ aria: { expanded: 'false' }, data: { toggle: 'dropdown' }, type: 'button' }
+    %span= current_user.name.presence || t('header.my_profile')
+    %span.fa.fa-caret-down
+  .dropdown-menu.dropdown-menu-right.apps-menu.help-menu.account-menu{ 'aria-labelledby': 'my-account-button' }
+    %ul
+      %li.account-who
+        %span.app-text
+          %span.app-name= current_user.name
+          - if current_user.email.present?
+            %span.app-description= current_user.email
+      %li.sep
+      %li= link_to t('app_nav.account_settings'), my_etm_path('identity'), class: 'app-link'
+      - if current_user.admin?
+        %li= link_to 'Admin', my_etm_path('admin'), class: 'app-link'
+      %li.sep
+      %li= link_to t('header.sign_out'), sign_out_path, class: 'app-link', method: :post

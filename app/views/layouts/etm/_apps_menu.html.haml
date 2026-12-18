@@ -1,0 +1,30 @@
+-# Switcher between the ETM tools. Replaces the former "Features" menu.
+- apps = []
+- if current_user
+  - apps << { name: t('header.load_scenario'), description: t('app_nav.my_etm_description'), url: my_etm_path('saved_scenarios'), fa: 'fa-folder-open' }
+- apps << { name: t('app_nav.single_scenario'), description: t('app_nav.single_scenario_description'), url: root_path, icon: 'header/single_scenario.svg', current: true }
+- if current_user
+  - apps << { name: t('app_nav.collections'), description: t('app_nav.collections_description'), url: my_etm_path('collections'), icon: 'pages/home/multi_year_charts.svg' }
+- apps << { name: t('app_nav.pyetm'), description: t('app_nav.pyetm_description'), url: 'https://quintel.github.io/pyetm/', icon: 'pages/home/pyetm_logo.png' }
+- apps << { name: t('app_nav.api'), description: t('app_nav.api_description'), url: 'https://docs.energytransitionmodel.com/api/intro', icon: 'pages/home/rubik.png' }
+- apps << { name: t('app_nav.dataset_manager'), description: t('app_nav.dataset_manager_description'), url: 'https://data.energytransitionmodel.com/', icon: 'pages/home/local_global.svg' }
+
+.dropdown
+  %button#apps-button.nav-link.icon-button{ aria: { expanded: 'false', label: t('app_nav.apps') }, title: t('app_nav.apps'), data: { toggle: 'dropdown', 'dropdown-trigger': 'click' }, type: 'button' }
+    %span.fa.fa-th
+  .dropdown-menu.dropdown-menu-right.apps-menu{ 'aria-labelledby': 'apps-button' }
+    %ul
+      - apps.each do |app|
+        - external = app[:url].start_with?('http')
+        %li
+          %a.app-link{ href: app[:url], class: ('current' if app[:current]), 'aria-current': ('page' if app[:current]), target: (external ? '_blank' : nil), rel: (external ? 'noopener noreferrer' : nil) }
+            %span.app-icon
+              - if app[:icon]
+                = image_tag app[:icon], alt: ''
+              - else
+                %span.fa{ class: app[:fa] }
+            %span.app-text
+              %span.app-name= app[:name]
+              %span.app-description= app[:description]
+            - if app[:current]
+              %span.fa.fa-check.app-check

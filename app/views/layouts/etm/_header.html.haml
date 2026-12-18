@@ -25,43 +25,20 @@
             = link_to "https://docs.energytransitionmodel.com/main/user_manual/model-versions", target: "_blank", rel: "noopener" do
               = t('versions.explained')
               %span.fa.fa-angle-right
-    .app-nav
-      = render partial: 'layouts/etm/about_menu'
-      = render partial: 'layouts/etm/features_menu'
-      = render partial: 'layouts/etm/development_menu'
 
   %ul.user-settings
-    %li.locale.nav-item
-      .dropdown
-        %button#locale-button.nav-link{ aria: { expanded: 'false'}, data: { toggle: 'dropdown' }, type: 'button' }
-          %span.fa.fa-globe
-          = t('header.current_language')
-          %span.fa.fa-caret-down
-        %ul.dropdown-menu.dropdown-menu-right{ 'aria-labelledby': 'locale-button' }
-          %li
-            %a.dropdown-item{ href: url_for(locale: 'en') }
-              = image_tag 'flags-24/uk.png'
-              English
-          %li
-            %a.dropdown-item{ href: url_for(locale: 'nl') }
-              = image_tag 'flags-24/nl.png'
-              Nederlands
-
+    %li.help.nav-item
+      = render partial: 'layouts/etm/help_menu'
+    %li.apps.nav-item
+      = render partial: 'layouts/etm/apps_menu'
+    %li.language.nav-item
+      = render partial: 'layouts/etm/language_menu'
     - if current_user
       %li.my-scenarios.nav-item
         %a.nav-link{ href: my_etm_path("saved_scenarios")}
           = t('header.load_scenario')
       %li.my-account.nav-item
-        .dropdown
-          %button#my-account-button.nav-link{ aria: { expanded: 'false' }, data: { toggle: 'dropdown' }, type: 'button' }
-            %span= current_user.name.presence || t('header.my_profile')
-            %span.fa.fa-caret-down
-          %ul.dropdown-menu.dropdown-menu-right{ 'aria-labelledby': 'my-account-button' }
-            %li= link_to t('header.my_profile'), my_etm_path('identity'), class: 'dropdown-item'
-            %li= link_to t('header.sign_out'), sign_out_path, class: 'dropdown-item', method: :post
-            - if current_user.admin?
-              %li.sep-above.admin
-                %a.dropdown-item{ href: my_etm_path("admin") } Admin
+        = render partial: 'layouts/etm/user_menu'
     - else
       %li.sign-up.nav-item
         %a.nav-link{ href: sign_up_url }

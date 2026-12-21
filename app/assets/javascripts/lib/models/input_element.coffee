@@ -12,10 +12,6 @@ class @InputElement extends Backbone.Model
     @bind('change:user_value', @update_collection)
     @bind('change:user_value', @additional_callbacks)
 
-    @bind('change:user_value', (input) =>
-      App.analytics.inputChanged(input.get('key'))
-    )
-
     if @get('unit') == 'boolean'
       @bind('change:user_value', @handle_boolean_callbacks)
       @bind('initial-set:user_value', @handle_boolean_callbacks)

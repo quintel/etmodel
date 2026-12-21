@@ -17,7 +17,6 @@ class @AppView extends Backbone.View
     @scenario    = new Scenario()
     @scenarioNav = new ScenarioNavView(model: @scenario, el: $('#scenario-nav'))
     @router      = new Router()
-    @analytics   = new Analytics(window.ga)
 
     @watchForLapsedSession() if globals.signed_in
 

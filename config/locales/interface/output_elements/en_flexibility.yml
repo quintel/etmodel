@@ -49,37 +49,6 @@ en:
         extent of price 'convergence' (how often prices are equal) is a measure for
         the success of market coupling. Coupling can be improved by increasing interconnector
         capacity between countries or by employing smarter market mechanisms."
-    energy_storage:
-      title: Energy Storage
-      short_description: This chart gives an impression of how the costs of conversion
-        technologies compare and at what point it might become economically interesting
-        to build first conversion units.
-      description: "This chart gives an impression of how the costs of conversion
-        technologies compare and at what point it might become economically interesting
-        to build first conversion units.\r\n\r\n<br/><br/>\r\n\r\nThe <b>x-axis</b>
-        of the chart displays the total installed generation capacity of wind and
-        solar. If values of ~15 GW of wind and solar capacity are exceeded, the first
-        occurrences of excess power are observed in The Netherlands. The <b>y-axis</b>
-        has the unit € / MWh. In case of wind turbines, it refers to the <i>present</i>
-        costs of total electricity production of inland wind turbines, as shown in
-        \r\n<a href=\"/scenario/costs/wind/investment\">'wind turbines' section of
-        Costs</a> \r\n\r\nIn case of the storage and conversion technology, the y-axis
-        indicates the cost for delivering useful energy via the conversion of excess.
-        \r\n\r\n<br/><br/>\r\n\r\nThe indicator line shows how much volatile capacity
-        you have installed (if you do not see a line, you installed more than 120
-        GW). It is the only thing in the chart that responds to your slider settings.
-        \r\n\r\n<br/><br/>\r\n\r\nTo generate the curves in this chart we made quite
-        a few assumptions, most importantly: \r\n\r\n<ul style=\"overflow: hidden\">\r\n\r\n<li>Excess
-        electricity is not exported, but curtailed, stored or converted.</li> \r\n<li>The
-        ratio of installed wind and solar capacities (x-axis) is fixed to the ratio
-        installed in 2010.</li> \r\n<li>Everything else stays the same; the chart
-        does not react to your slider settings.</li> \r\n<li>Only marginal cost are
-        displayed; in other words, the curves represent the cost for installing a
-        first conversion unit or one more wind turbine. </li> \r\n<li>Future cost
-        reductions of technologies are not taken into account (learning effects and
-        economy of scale).</li> \r\n</ul> \r\n\r\nFor a detailed explanation and a
-        complete list of assumptions, have a look at our <a href=\"https://docs.energytransitionmodel.com/main/electricity-storage/\"
-        target =\"_blank\">documentation</a>. "
     use_of_excess_electricity:
       title: Use of flexible electricity demand
       short_description: ''
@@ -292,8 +261,6 @@ en:
         the section <a href="/scenario/flexibility/flexibility_conversion/conversion-to-heat-for-district-heating">
         Flexibility</a>. For more information, see the
         <a href="https://docs.energytransitionmodel.com/main/electricity-conversion/#power-to-heat" target=\"_blank\">documentation</a>.
-    flexibility_monthly_carriers_cumulative_imbalance:
-      title: Cumulative imbalance per month
     merit_order:
       title: Merit order capacities and marginal costs
       short_description: ''

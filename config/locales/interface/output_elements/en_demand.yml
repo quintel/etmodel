@@ -9,15 +9,6 @@ en:
         this section. The graph shows final energy use, so conversion losses for producing
         heat or power are not included. \r\n\r\n<br/><br/>\r\nYou can click '<u>Change
         chart</u>' above the graph, to select different graphs about energy demand."
-    source_of_heat_and_electricity_in_industry:
-      title: Heat and electricity sources in industry
-      short_description: Industrial
-      description: "This graph shows how the electricity and heat that industry uses,
-        is generated. If it is not generated using CHP units, heat is made with the
-        other options visible on the Industry 'Heat' page. Centrally produced electricity
-        is lumped together here. You will get a chance to choose production methods
-        under the 'Supply' section. \r\n<br/><br/>\r\nYou can click '<u>Change chart</u>'
-        above the graph, to select different graphs about industrial energy demand."
     use_of_final_demand_in_industry_aluminium:
       title: Final energy demand aluminium
       short_description: Aluminium
@@ -201,10 +192,6 @@ en:
       title: Final energy demand for public transport per technology
       short_description: ''
       description: ''
-    use_of_final_demand_in_freight_transport_technologies:
-      title: Final energy demand for freight transport fuels
-      short_description: ''
-      description: ''
     use_of_final_demand_in_freight_shipping_transport:
       title: Final energy demand for domestic navigation per carrier
       short_description:
@@ -375,21 +362,6 @@ en:
         example. <br/><br/>
         You can click <u>Change chart</u> above the graph,
         to select different graphs about energy demand.
-    effect_of_insulation_in_households:
-      title: Residential heating demand with insulation
-      short_description: Household
-      description: "This graph shows how household final demand for heat and electricity
-        change in the future. It also shows reduction in heat demand as a result of
-        better insulation. Heat and electricity demand depend in part on economic
-        or population growth, but electricity demand also depends on efficiency improvements
-        or the use of alternative technologies.\r\n<br/><br/>\r\nThis graph shows
-        \"useful demand\", which is the energy actually used for a given purpose.
-        This differs from \"final demand\" shown in some of the other graphs in the
-        model, which is the input from energy sources before it's converted to it's
-        useful purpose.\r\n<br/><br/>\r\nThat is why the electricity demand in this
-        graph does not include electricity used for heating, as it is already included
-        in the heating demand.\r\n<br/><br/>\r\nYou can click '<u>Change chart</u>'
-        above the graph, to select different graphs about energy demand."
     source_of_cooling_in_households:
       title: Cooling demand in residences
       short_description: Households
@@ -411,14 +383,6 @@ en:
         Will households keep using mostly gas, or will they switch to electric cooking
         or any of the other available technologies? It all changes the energy mix
         used for cooking."
-    population_residences_overview:
-      title: Overview of population and residences
-      short_description: This table displays the population, the number of residences
-        and the average number of inhabitants per residence in the present and the
-        future scenario.
-      description: This table displays the population, the number of residences and
-        the average number of inhabitants per residence in the present and the future
-        scenario.
     household_heat_demand_and_production:
       title: Heat demand and production in households
       short_description: ''
@@ -438,9 +402,6 @@ en:
     household_space_heater_hhp_hourly_demand:
       title: Demand curve of hybrid heat pump (gas) in households
       short_description:
-      description:
-    hybrid_heat_pump:
-      title: Electricity and gas shares of hybrid heat pump in households
       description:
     agriculture_local_heat_mekko:
       title: Supply and demand of heat from local CHPs

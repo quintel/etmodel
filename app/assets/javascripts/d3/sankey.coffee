@@ -24,7 +24,6 @@ D3.sankey =
           {id: 'extracted_oil',                column: 0, label: 'extracted_oil',                     color: '#8c564b'},
           {id: 'imported_oil',                 column: 0, label: 'imported_oil',                      color: '#8c564b'},
           {id: 'imported_biofuels',            column: 0, label: 'imported_biofuels',                 color: '#2ca02c'},
-          {id: 'oil_products',                 column: 0, label: 'oil_products',                      color: '#8c564b'},
           {id: 'imported_methanol',            column: 0, label: 'imported_methanol',                 color: '#FF8C8C'},
           {id: 'not_defined',                  column: 0, label: 'not_defined',                       color: '#DCDCDC'},
 
@@ -188,7 +187,6 @@ D3.sankey =
           {left: 'coal_and_coal_products',       right: 'bunkers',                   gquery: 'sankey_0_to_2_coal_and_coal_products_to_bunkers',        color: '#252525'},
           {left: 'coal_and_coal_products',       right: 'feedstock',                 gquery: 'sankey_0_to_2_coal_and_coal_products_to_feedstock',      color: '#252525'},
           {left: 'coal_and_coal_products',       right: 'export',                    gquery: 'sankey_0_to_2_coal_and_coal_products_to_export',         color: '#252525'},
-          #{left: 'coal_and_coal_products',      right: 'losses',                    gquery: 'sankey_0_to_2_coal_and_coal_products_to_loss',           color: '#DCDCDC'},
 
           {left: 'geothermal',                   right: 'agriculture',               gquery: 'sankey_0_to_2_geothermal_to_agriculture',                color: '#787821'},
           {left: 'geothermal',                   right: 'households',                gquery: 'sankey_0_to_2_geothermal_to_households',                 color: '#787821'},
@@ -199,7 +197,6 @@ D3.sankey =
           {left: 'geothermal',                   right: 'other',                     gquery: 'sankey_0_to_2_geothermal_to_other',                      color: '#787821'},
           {left: 'geothermal',                   right: 'bunkers',                   gquery: 'sankey_0_to_2_geothermal_to_bunkers',                    color: '#787821'},
           {left: 'geothermal',                   right: 'feedstock',                 gquery: 'sankey_0_to_2_geothermal_to_feedstock',                  color: '#787821'},
-          #{left: 'geothermal',                  right: 'export',                    gquery: 'sankey_0_to_2_geothermal_to_export',                     color: '#787821'},
 
           {left: 'natural_gas',                  right: 'export',                    gquery: 'sankey_0_to_2_natural_gas_to_export',                     color: '#7f7f7f'},
           {left: 'natural_gas',                 right: 'losses',                    gquery: 'sankey_0_to_2_natural_gas_to_loss',                     color: '#DCDCDC'},
@@ -213,9 +210,7 @@ D3.sankey =
           {left: 'solar_thermal',                right: 'other',                     gquery: 'sankey_0_to_2_solar_thermal_to_other',                   color: '#ffcc00'},
           {left: 'solar_thermal',                right: 'bunkers',                   gquery: 'sankey_0_to_2_solar_thermal_to_bunkers',                 color: '#ffcc00'},
           {left: 'solar_thermal',                right: 'feedstock',                 gquery: 'sankey_0_to_2_solar_thermal_to_feedstock',               color: '#ffcc00'},
-          #{left: 'solar_thermal',               right: 'export',                    gquery: 'sankey_0_to_2_solar_thermal_to_export',                  color: '#ffcc00'},
 
-          #{left: 'uranium',                     right: 'losses',                    gquery: 'sankey_0_to_2_uranium_to_loss',                     color: '#DCDCDC'},
 
           {left: 'imported_liquid_hydrogen',     right: 'export',                    gquery: 'sankey_0_to_2_imported_liquid_hydrogen_to_export',       color: '#87cfeb'},
 
@@ -303,7 +298,6 @@ D3.sankey =
           {left: 'network_gas',                  right: 'other',                     gquery: 'sankey_1_to_2_network_gas_to_other',                     color: '#7f7f7f'},
           {left: 'network_gas',                  right: 'bunkers',                   gquery: 'sankey_1_to_2_network_gas_to_bunkers',                   color: '#7f7f7f'},
           {left: 'network_gas',                  right: 'feedstock',                 gquery: 'sankey_1_to_2_network_gas_to_feedstock',                 color: '#7f7f7f'},
-          #{left: 'network_gas',                 right: 'export',                    gquery: 'sankey_1_to_2_network_gas_to_export',                   color: '#7f7f7f'},
           {left: 'network_gas',                  right: 'losses',                      gquery: 'sankey_1_to_2_network_gas_to_loss',                     color: '#DCDCDC'},
 
           {left: 'methanol',                     right: 'transport',                 gquery: 'sankey_1_to_2_methanol_to_transport',                    color: '#FF8C8C'},
@@ -792,7 +786,6 @@ D3.sankey =
           {id: 'chemical_fertilizer',             column: 1, label: 'chemical_fertilizer',       color: '#A0522D'},
           {id: 'fischer_tropsch',                 column: 1, label: 'fischer_tropsch',           color: '#696969'},
           {id: 'methanol_synthesis',              column: 1, label: 'methanol_synthesis',        color: '#708090'},
-          {id: 'pyrolysis',                       column: 1, label: 'pyrolysis',                 color: '#556B2F'},
           {id: 'pyrolysis_fractionation',         column: 1, label: 'pyrolysis_fractionation',   color: '#556B2F'},
           {id: 'methanol_to_jet',                 column: 1, label: 'methanol_to_jet',           color: '#696969'},
           {id: 'hvo_bio_kerosene',                column: 1, label: 'hvo_bio_kerosene',          color: '#2E8B57'},
@@ -1075,7 +1068,6 @@ D3.sankey =
           {id: 'chps',                            column: 1, label: 'chps',                           color: '#9467bd'},
           {id: 'backup_heater',                   column: 1, label: 'backup_heater',                  color: '#9467bd'},
           {id: 'agriculture',         column: 2, label: 'agriculture',                    color: '#FFD700'},
-          {id: 'agriculture',  column: 2, label: 'agriculture',                    color: '#FFD700'},
           {id: 'electricity_grid_right',          column: 2, label: 'electricity_grid',               color: '#1f77b4'},
           {id: 'wasted_heat',                     column: 2, label: 'wasted_heat',                    color: '#d62728'},
           {id: 'conversion_losses',               column: 2, label: 'losses',              color: '#DCDCDC'}

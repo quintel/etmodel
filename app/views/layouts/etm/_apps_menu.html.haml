@@ -14,6 +14,7 @@
     %span.fa.fa-th
   .dropdown-menu.dropdown-menu-right.apps-menu{ 'aria-labelledby': 'apps-button' }
     %ul
+      %li.menu-section= t('app_nav.apps')
       - apps.each do |app|
         - external = app[:url].start_with?('http')
         %li

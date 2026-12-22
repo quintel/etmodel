@@ -12,7 +12,7 @@
           %span.version-current= versions.find(&:current?).short_name
           %span.fa.fa-caret-down
         .dropdown-menu.dropdown-menu-right.version-dropdown{ 'aria-labelledby': 'version-button' }
-          .version-title= t('versions.title')
+          .menu-section= t('versions.title')
           %ul#version-links
             - versions.each do |version|
               %li

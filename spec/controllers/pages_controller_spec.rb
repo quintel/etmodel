@@ -78,33 +78,28 @@ describe PagesController, vcr: { allow_playback_repeats: true } do
   context 'when visiting as a guest' do
     before { get :root }
 
-    it 'does not have a link to the admin section' do
-      expect(response.body).not_to have_css('#settings_menu li.admin')
+    it 'has sign up and log in links but no account menu' do
+      expect(response.body).to have_css('.sign-up a', text: 'Sign up').and have_css('.sign-in a', text: 'Log in')
+      expect(response.body).not_to have_css('.my-account')
     end
   end
 
   context 'when visiting as a signed-in user' do
+    let(:user) { FactoryBot.create(:user) }
+
     before do
-      sign_in FactoryBot.create(:user)
+      sign_in user
 
       VCR.use_cassette('pages_controller/signed_in_user', allow_playback_repeats: true) do
         get :root
       end
     end
 
-    it 'does not have a link to the admin section' do
-      expect(response.body).not_to have_css('.my-account li.admin')
-    end
-  end
-
-  context 'when visiting as an admin' do # TODO: FIXME, test fails on occasion when it requests the token from MyETM
-    before do
-      sign_in FactoryBot.create(:admin)
-      get :root
-    end
-
-    it 'has a link to the admin section' do
-      expect(response.body).to have_css('.my-account li.admin')
+    it 'has a My Scenarios button and an account menu behind a head icon' do
+      expect(response.body).to have_css('.my-scenarios a', text: 'My Scenarios')
+      expect(response.body).to have_css('#my-account-button[aria-label="Account"]', text: /\A\s*\z/)
+      expect(response.body).to have_css('.account-who', text: user.name).and have_css('.account-who', text: user.email)
+      expect(Capybara.string(response.body).all('.account-menu a').map(&:text)).to eq(['Account settings', 'Sign out'])
     end
   end
 

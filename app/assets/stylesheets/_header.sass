@@ -53,7 +53,7 @@ header.main-header
       font-weight: 400
       color: #fff
       border: 1px solid #b4bcff
-      padding: 0.35rem 0.9rem
+      padding: 0 0.9rem
       border-radius: 50rem
       span.fa
         margin-top: 2px
@@ -78,11 +78,8 @@ header.main-header
       &::before
         right: calc(0.9rem + 1px)
 
-      .version-title
-        color: darken($landing-grey, 8%)
-        font-size: 0.8125rem
-        font-weight: 500
-        padding: 1rem 1.25rem 0.25rem
+      .menu-section
+        padding: 0.75rem 1.25rem 0.25rem
 
       ul
         list-style: none
@@ -148,17 +145,19 @@ header.main-header
     display: flex
     padding: 0 1rem
 
-  // Links and buttons in the main navbar.
+  // Links and buttons in the main navbar, all with the same height.
   .nav-link
+    align-items: center
     background: none
     border: none
     color: #fff
     cursor: pointer
-    display: block
+    display: flex
     font-size: 0.875rem
     font-weight: 500
+    height: 2.25rem
     line-height: 20px
-    padding: 0.35rem 0.5rem
+    padding: 0 0.5rem
     &:hover
       color: rgba(255, 255, 255, 0.8)
       text-decoration: none
@@ -177,28 +176,14 @@ header.main-header
       display: inline-block
       margin-right: 0.125rem
 
-  // Special styles for the rounded pills used for "My Scenarios" and "My Account"
-  .my-scenarios
-    padding-right: 0
-    a
-      border-top-left-radius: 50rem
-      border-bottom-left-radius: 50rem
-  .my-account
-    margin-left: 1px !important
-    padding-left: 0
-    button
-      border-top-right-radius: 50rem
-      border-bottom-right-radius: 50rem
-  .sign-in, .sign-up, .my-account, .my-scenarios
+  .sign-in, .sign-up, .my-scenarios
     white-space: nowrap
-  .sign-in button, .sign-up a
+
+  .my-scenarios a, .sign-up a
     border-radius: 50rem
+    padding: 0 0.9rem
 
-  .my-scenarios a, .my-account button, .sign-in button, .sign-up a
-    padding: 0.35rem 0.9rem
-    margin: 0
-
-  .my-scenarios a, .my-account button, .sign-in button
+  .my-scenarios a, .my-account button
     background: rgba(255, 255, 255, 0.1)
     &:hover
       background: rgba(255, 255, 255, 0.15)
@@ -220,9 +205,6 @@ header.main-header
     padding-left: 1rem
     padding-right: 1rem
 
-  .my-account
-    height: 100%
-
   .user-settings .dropdown-menu img
     margin: -4px 0 0
     vertical-align: middle
@@ -240,20 +222,12 @@ header.main-header
 // Help (?) and apps menus in the top right, replacing the About, Features and Collaborate menus.
 
 header.main-header
-  // Vertically centre every item on the right, including the "My Scenarios | name" pill.
+  // Vertically centre every item on the right.
   .user-settings
     align-items: center
     height: 100%
-  .my-scenarios, .my-account
-    align-items: center
-    display: flex
-    height: 100%
-  .my-account .dropdown
-    align-items: center
-    display: flex
-    height: 100%
 
-  .help, .language, .apps
+  .help, .language, .apps, .my-account
     height: 100%
     margin-left: 0.25rem
     .dropdown
@@ -274,10 +248,7 @@ header.main-header
       background: $light-blue
 
   .nav-link.icon-button
-    align-items: center
     border-radius: 50%
-    display: flex
-    height: 2.25rem
     justify-content: center
     padding: 0
     width: 2.25rem
@@ -287,23 +258,24 @@ header.main-header
       background: rgba(255, 255, 255, 0.15)
       color: white
 
-// The help menu shares the apps menu styling, with plain rows and small section labels.
+// Small label at the top of every header menu.
+.dropdown-menu .menu-section
+  color: darken($landing-grey, 8%)
+  font-size: 0.6875rem
+  font-weight: 500
+  letter-spacing: 0.06em
+  line-height: 1.3
+  padding: 0.25rem 0.625rem
+  text-transform: uppercase
+
+// The help menu shares the apps menu styling, with plain rows and a second section.
 .dropdown-menu.apps-menu.help-menu
   width: 15rem
 
-  li.menu-section
+  li.menu-section:not(:first-child)
     border-top: 1px solid $landing-border-color
-    color: $landing-grey
-    font-size: 0.6875rem
-    font-weight: 500
-    letter-spacing: 0.06em
     margin-top: 0.375rem
-    padding: 0.625rem 0.625rem 0.25rem
-    text-transform: uppercase
-    &:first-child
-      border-top: none
-      margin-top: 0
-      padding-top: 0.25rem
+    padding-top: 0.625rem
 
   li
     line-height: 1.3
@@ -328,31 +300,15 @@ header.main-header
   .app-name
     font-weight: 500
 
-// Account menu behind the name button, and the language menu. Same rows as the help menu.
+// Account menu behind the head icon, and the language menu. Same rows as the help menu.
 .dropdown-menu.apps-menu.account-menu
-  width: 17rem
-
   .account-who
-    align-items: center
-    display: flex
-    gap: 0.75rem
     padding: 0.375rem 0.625rem 0.5rem
-    .app-name
-      color: #1f2937
-      font-weight: 500
     .app-description
-      overflow: hidden
-      text-overflow: ellipsis
-      white-space: nowrap
-
-  li.sep
-    border-top: 1px solid $landing-border-color
-    margin: 0.25rem 0
-    padding: 0
+      display: block
 
 a.app-link.language-option
-  .fa-check
-    color: $landing-green
+  .app-check
     margin-left: auto
   &.current .app-name
     font-weight: 500
@@ -586,7 +542,7 @@ a.app-link.language-option
     padding: 0
 
   // Items which will have a divider above them.
-  li.sep-above, li.sep
+  li.sep-above
     border-top: 1px solid rgba(0, 0, 0, 0.15)
     margin-top: 0.5rem
     padding-top: 0.5rem

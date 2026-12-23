@@ -4,39 +4,64 @@ en:
     emissions_overview:
       title: Total greenhouse gas emissions (CO<sub>2</sub> eq)
       short_description:
-      description: "Total greenhouse gas emissions of all sectors, split into energetic and non-energetic CO<sub>2</sub> and other greenhouse gases, and indirect CO<sub>2</sub> emissions. Includes LULUCF and international transport."
+      description: |
+        Total greenhouse gas emissions of all sectors, split into energetic and non-energetic
+        CO<sub>2</sub> and other greenhouse gases, and delayed CO<sub>2</sub> emissions. This chart
+        includes LULUCF emissions. International transport emissions are only included for the share
+        set in the International transport section.
     emissions_agriculture:
       title: Greenhouse gas emissions Agriculture (CO<sub>2</sub> eq)
       short_description:
-      description: "Greenhouse gas emissions of agriculture from energy use, for example by machines and greenhouses, and from non-energetic processes, such as livestock, manure, soil cultivation and the use of lime."
+      description: |
+        Greenhouse gas emissions of agriculture from energy use, for example by machines and
+        greenhouses, and from non-energy use, such as livestock, manure, soil cultivation and the
+        use of lime.
     emissions_built_environment:
       title: Greenhouse gas emissions Built Environment (CO<sub>2</sub> eq)
       short_description:
-      description: "Greenhouse gas emissions of households and buildings from energy use, such as heating, cooling, lighting, appliances and cooking."
+      description: |
+        Greenhouse gas emissions of households and buildings from energy use, such as heating,
+        cooling, lighting, appliances and cooking.
     emissions_industry:
       title: Greenhouse gas emissions Industry (CO<sub>2</sub> eq)
       short_description:
-      description: "Greenhouse gas emissions of industry from energy use and from non-energetic processes, such as the use of feedstock in the chemical industry or the production of steel and aluminium."
+      description: |
+        Greenhouse gas emissions of industry from energy use and from non-energetic processes, such
+        as the use of feedstock in the chemical industry or the production of steel and aluminium.
     emissions_energy:
       title: Greenhouse gas emissions Energy (CO<sub>2</sub> eq)
       short_description:
-      description: "Greenhouse gas emissions of the energy sector from the production of electricity, heat, fuels, hydrogen and methanol, fugitive emissions and CCUS. Non-energetic CO<sub>2</sub> includes the delayed CO<sub>2</sub> emissions of 'Other utilisation' of captured CO<sub>2</sub>."
+      description: |
+        Greenhouse gas emissions of the energy sector from the production of electricity, heat,
+        fuels, hydrogen and methanol, fugitive emissions and CCUS.
     emissions_transport:
       title: Greenhouse gas emissions Transport (CO<sub>2</sub> eq)
       short_description:
-      description: "Greenhouse gas emissions of national transport and of international aviation and navigation."
+      description: |
+        Greenhouse gas emissions of national transport and of international aviation and navigation.
+        <b>Note</b>: the sliders for international aviation and international navigation only take
+        effect once the share of their energy demand to be included in the scenario has been set in
+        the <a href=/scenario/demand/transport_international_transport/international-transport>
+        International transport</a> section.
     emissions_other:
       title: Greenhouse gas emissions Other (CO<sub>2</sub> eq)
       short_description:
-      description: "Greenhouse gas emissions of other sectors and other transportation, and indirect CO<sub>2</sub> emissions caused by the atmospheric oxidation of methane, carbon monoxide and NMVOC."
+      description: |
+        Greenhouse gas emissions of other sectors and other transportation, and indirect
+        CO<sub>2</sub> emissions caused by the atmospheric oxidation of methane, carbon monoxide and
+        NMVOC.
     emissions_waste:
       title: Greenhouse gas emissions Waste (CO<sub>2</sub> eq)
       short_description:
-      description: "Non-energetic greenhouse gas emissions of waste management."
+      description: |
+        Non-energetic greenhouse gas emissions of waste management.
     emissions_lulucf:
       title: Greenhouse gas emissions LULUCF (CO<sub>2</sub> eq)
       short_description:
-      description: "Greenhouse gas emissions and removals of land use, land-use change and forestry (LULUCF). CO<sub>2</sub> is negative when more CO<sub>2</sub> is removed than emitted."
+      description: |
+        Greenhouse gas emissions and CO<sub>2</sub> removals from land use, land-use change and
+        forestry (LULUCF). CO<sub>2</sub> is negative if CO<sub>2</sub> is removed by LULUCF on an
+        annual basis.
     direct_emissions_per_category:
       title: Direct total GHG emissions per category (future)
       short_description:

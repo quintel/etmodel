@@ -32,6 +32,9 @@ module Etm
     # Custom 404 and 500 page
     config.exceptions_app = routes
 
+    # No image attachments: no image_processing gem.
+    config.active_storage.variant_processor = :disabled
+
     # Hopefully fixes Segfaults in sassc: https://github.com/sass/sassc-ruby/issues/197
     config.assets.configure { |env| env.export_concurrent = false }
   end

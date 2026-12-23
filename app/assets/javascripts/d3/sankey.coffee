@@ -24,7 +24,6 @@ D3.sankey =
           {id: 'extracted_oil',                column: 0, label: 'extracted_oil',                     color: '#8c564b'},
           {id: 'imported_oil',                 column: 0, label: 'imported_oil',                      color: '#8c564b'},
           {id: 'imported_biofuels',            column: 0, label: 'imported_biofuels',                 color: '#2ca02c'},
-          {id: 'oil_products',                 column: 0, label: 'oil_products',                      color: '#8c564b'},
           {id: 'imported_methanol',            column: 0, label: 'imported_methanol',                 color: '#FF8C8C'},
           {id: 'not_defined',                  column: 0, label: 'not_defined',                       color: '#DCDCDC'},
 
@@ -188,7 +187,6 @@ D3.sankey =
           {left: 'coal_and_coal_products',       right: 'bunkers',                   gquery: 'sankey_0_to_2_coal_and_coal_products_to_bunkers',        color: '#252525'},
           {left: 'coal_and_coal_products',       right: 'feedstock',                 gquery: 'sankey_0_to_2_coal_and_coal_products_to_feedstock',      color: '#252525'},
           {left: 'coal_and_coal_products',       right: 'export',                    gquery: 'sankey_0_to_2_coal_and_coal_products_to_export',         color: '#252525'},
-          #{left: 'coal_and_coal_products',      right: 'losses',                    gquery: 'sankey_0_to_2_coal_and_coal_products_to_loss',           color: '#DCDCDC'},
 
           {left: 'geothermal',                   right: 'agriculture',               gquery: 'sankey_0_to_2_geothermal_to_agriculture',                color: '#787821'},
           {left: 'geothermal',                   right: 'households',                gquery: 'sankey_0_to_2_geothermal_to_households',                 color: '#787821'},
@@ -199,7 +197,6 @@ D3.sankey =
           {left: 'geothermal',                   right: 'other',                     gquery: 'sankey_0_to_2_geothermal_to_other',                      color: '#787821'},
           {left: 'geothermal',                   right: 'bunkers',                   gquery: 'sankey_0_to_2_geothermal_to_bunkers',                    color: '#787821'},
           {left: 'geothermal',                   right: 'feedstock',                 gquery: 'sankey_0_to_2_geothermal_to_feedstock',                  color: '#787821'},
-          #{left: 'geothermal',                  right: 'export',                    gquery: 'sankey_0_to_2_geothermal_to_export',                     color: '#787821'},
 
           {left: 'natural_gas',                  right: 'export',                    gquery: 'sankey_0_to_2_natural_gas_to_export',                     color: '#7f7f7f'},
           {left: 'natural_gas',                 right: 'losses',                    gquery: 'sankey_0_to_2_natural_gas_to_loss',                     color: '#DCDCDC'},
@@ -213,9 +210,7 @@ D3.sankey =
           {left: 'solar_thermal',                right: 'other',                     gquery: 'sankey_0_to_2_solar_thermal_to_other',                   color: '#ffcc00'},
           {left: 'solar_thermal',                right: 'bunkers',                   gquery: 'sankey_0_to_2_solar_thermal_to_bunkers',                 color: '#ffcc00'},
           {left: 'solar_thermal',                right: 'feedstock',                 gquery: 'sankey_0_to_2_solar_thermal_to_feedstock',               color: '#ffcc00'},
-          #{left: 'solar_thermal',               right: 'export',                    gquery: 'sankey_0_to_2_solar_thermal_to_export',                  color: '#ffcc00'},
 
-          #{left: 'uranium',                     right: 'losses',                    gquery: 'sankey_0_to_2_uranium_to_loss',                     color: '#DCDCDC'},
 
           {left: 'imported_liquid_hydrogen',     right: 'export',                    gquery: 'sankey_0_to_2_imported_liquid_hydrogen_to_export',       color: '#87cfeb'},
 
@@ -303,7 +298,6 @@ D3.sankey =
           {left: 'network_gas',                  right: 'other',                     gquery: 'sankey_1_to_2_network_gas_to_other',                     color: '#7f7f7f'},
           {left: 'network_gas',                  right: 'bunkers',                   gquery: 'sankey_1_to_2_network_gas_to_bunkers',                   color: '#7f7f7f'},
           {left: 'network_gas',                  right: 'feedstock',                 gquery: 'sankey_1_to_2_network_gas_to_feedstock',                 color: '#7f7f7f'},
-          #{left: 'network_gas',                 right: 'export',                    gquery: 'sankey_1_to_2_network_gas_to_export',                   color: '#7f7f7f'},
           {left: 'network_gas',                  right: 'losses',                      gquery: 'sankey_1_to_2_network_gas_to_loss',                     color: '#DCDCDC'},
 
           {left: 'methanol',                     right: 'transport',                 gquery: 'sankey_1_to_2_methanol_to_transport',                    color: '#FF8C8C'},
@@ -695,70 +689,6 @@ D3.sankey =
           {left: 'bio_oil',                       right: 'electricity_production',               gquery: 'bio_oil_to_electricity_production_in_biomass_sankey', color: '#9E9911'},
           {left: 'bio_oil',                       right: 'heat_production',                      gquery: 'bio_oil_to_heat_production_in_biomass_sankey', color: '#9E9911'},
         ]
-    co2_sankey:
-      data:
-        nodes: [
-          {id: 'coal',                            column: 0, label: 'coal',                    color: '#252525'},
-          {id: 'natural_gas',                     column: 0, label: 'natural_gas',             color: '#7f7f7f'},
-          {id: 'oil',                             column: 0, label: 'oil',                     color: '#854321'},
-          {id: 'non_biogenic_waste',              column: 0, label: 'non_biogenic_waste',      color: '#BA7D40'},
-          {id: 'biomass_products',                column: 0, label: 'biomass_waste_greengas',  color: '#2ca02c'},
-          {id: 'dac',                             column: 0, label: 'dac',                     color: '#b71540'},
-          {id: 'households',                      column: 1, label: 'households'},
-          {id: 'buildings',                       column: 1, label: 'buildings'},
-          {id: 'transport',                       column: 1, label: 'transport'},
-          {id: 'bunkers',                         column: 1, label: 'bunkers'},
-          {id: 'industry',                        column: 1, label: 'industry',                color: '#854321'},
-          {id: 'agriculture',                     column: 1, label: 'agriculture',             color: '#446600'},
-          {id: 'energy',                          column: 1, label: 'energy',                  color: '#73264d'},
-          {id: 'other',                           column: 1, label: 'other'},
-          {id: 'emitted',                         column: 2, label: 'emitted',                 color: '#d62728'},
-          {id: 'captured',                        column: 2, label: 'captured_co2',            color: '#1f77b4'}
-        ]
-        links: [
-          {left: 'coal',                          right: 'households',               gquery: 'households_coal_total_in_co2_sankey', color: '#252525'},
-          {left: 'natural_gas',                   right: 'households',               gquery: 'households_natural_gas_total_in_co2_sankey', color: '#7f7f7f'},
-          {left: 'oil',                           right: 'households',               gquery: 'households_oil_total_in_co2_sankey', color: '#854321'},
-          {left: 'biomass_products',              right: 'households',               gquery: 'households_biomass_total_in_co2_sankey', color: '#2ca02c'},
-          {left: 'coal',                          right: 'buildings',                gquery: 'buildings_coal_total_in_co2_sankey', color: '#252525'},
-          {left: 'natural_gas',                   right: 'buildings',                gquery: 'buildings_natural_gas_total_in_co2_sankey', color: '#7f7f7f'},
-          {left: 'oil',                           right: 'buildings',                gquery: 'buildings_oil_total_in_co2_sankey', color: '#854321'},
-          {left: 'biomass_products',              right: 'buildings',                gquery: 'buildings_biomass_total_in_co2_sankey', color: '#2ca02c'},
-          {left: 'coal',                          right: 'transport',                gquery: 'transport_coal_total_in_co2_sankey', color: '#252525'},
-          {left: 'natural_gas',                   right: 'transport',                gquery: 'transport_natural_gas_total_in_co2_sankey', color: '#7f7f7f'},
-          {left: 'oil',                           right: 'transport',                gquery: 'transport_oil_total_in_co2_sankey', color: '#854321'},
-          {left: 'biomass_products',              right: 'transport',                gquery: 'transport_biomass_total_in_co2_sankey', color: '#2ca02c'},
-          {left: 'natural_gas',                   right: 'bunkers',                  gquery: 'bunkers_natural_gas_total_in_co2_sankey', color: '#7f7f7f'},
-          {left: 'oil',                           right: 'bunkers',                  gquery: 'bunkers_oil_total_in_co2_sankey', color: '#854321'},
-          {left: 'biomass_products',              right: 'bunkers',                  gquery: 'bunkers_biomass_total_in_co2_sankey', color: '#2ca02c'},
-          {left: 'coal',                          right: 'industry',                 gquery: 'industry_coal_total_in_co2_sankey', color: '#252525'},
-          {left: 'natural_gas',                   right: 'industry',                 gquery: 'industry_natural_gas_total_in_co2_sankey', color: '#7f7f7f'},
-          {left: 'oil',                           right: 'industry',                 gquery: 'industry_oil_total_in_co2_sankey', color: '#854321'},
-          {left: 'biomass_products',              right: 'industry',                 gquery: 'industry_biomass_total_in_co2_sankey', color: '#2ca02c'},
-          {left: 'natural_gas',                   right: 'agriculture',              gquery: 'agriculture_natural_gas_total_in_co2_sankey', color: '#7f7f7f'},
-          {left: 'oil',                           right: 'agriculture',              gquery: 'agriculture_oil_total_in_co2_sankey', color: '#854321'},
-          {left: 'biomass_products',              right: 'agriculture',              gquery: 'agriculture_biomass_total_in_co2_sankey', color: '#2ca02c'},
-          {left: 'coal',                          right: 'other',                    gquery: 'other_coal_total_in_co2_sankey', color: '#252525'},
-          {left: 'natural_gas',                   right: 'other',                    gquery: 'other_natural_gas_total_in_co2_sankey', color: '#7f7f7f'},
-          {left: 'oil',                           right: 'other',                    gquery: 'other_oil_total_in_co2_sankey', color: '#854321'},
-          {left: 'biomass_products',              right: 'other',                    gquery: 'other_biomass_total_in_co2_sankey', color: '#2ca02c'},
-          {left: 'coal',                          right: 'energy',                   gquery: 'energy_coal_total_in_co2_sankey', color: '#252525'},
-          {left: 'natural_gas',                   right: 'energy',                   gquery: 'energy_natural_gas_total_in_co2_sankey', color: '#7f7f7f'},
-          {left: 'oil',                           right: 'energy',                   gquery: 'energy_oil_total_in_co2_sankey', color: '#854321'},
-          {left: 'non_biogenic_waste',            right: 'energy',                   gquery: 'energy_non_biogenic_waste_total_in_co2_sankey', color: '#BA7D40'},
-          {left: 'biomass_products',              right: 'energy',                   gquery: 'energy_biomass_total_in_co2_sankey', color: '#2ca02c'},
-          {left: 'dac',                           right: 'energy',                   gquery: 'energy_dac_total_in_co2_sankey', color: '#b71540'},
-          {left: 'households',                    right: 'emitted',                  gquery: 'households_emitted_in_co2_sankey', color: '#8B0000'},
-          {left: 'buildings',                     right: 'emitted',                  gquery: 'buildings_emitted_in_co2_sankey', color: '#8B0000'},
-          {left: 'transport',                     right: 'emitted',                  gquery: 'transport_emitted_in_co2_sankey', color: '#8B0000'},
-          {left: 'bunkers',                       right: 'emitted',                  gquery: 'bunkers_emitted_in_co2_sankey', color: '#8B0000'},
-          {left: 'industry',                      right: 'emitted',                  gquery: 'industry_emitted_in_co2_sankey', color: '#8B0000'},
-          {left: 'agriculture',                   right: 'emitted',                  gquery: 'agriculture_emitted_in_co2_sankey', color: '#8B0000'},
-          {left: 'other',                         right: 'emitted',                  gquery: 'other_emitted_in_co2_sankey', color: '#8B0000'},
-          {left: 'energy',                        right: 'emitted',                  gquery: 'energy_emitted_in_co2_sankey', color: '#8B0000'},
-          {left: 'industry',                      right: 'captured',                 gquery: 'industry_captured_in_co2_sankey', color: '#1f77b4'},
-          {left: 'energy',                        right: 'captured',                 gquery: 'energy_captured_in_co2_sankey', color: '#1f77b4'}
-        ]
     ccus_sankey:
       data:
         nodes: [
@@ -831,223 +761,6 @@ D3.sankey =
           {left: 'offshore_electrolyser',   right: 'conversion_losses',         gquery: 'offshore_electrolyser_to_conversion_losses_in_sankey',         color: '#cc0000'},
           {left: 'from_offshore_network',   right: 'onshore_hv_network',        gquery: 'from_offshore_network_to_onshore_hv_network_in_sankey',        color: '#1f77b4'}
         ]
-    sankey:
-      data:
-        nodes: [
-          {id: 'coal_and_derivatives',         column: 0, label: 'coal',                   color: '#252525'},
-          {id: 'oil_and_derivatives',          column: 0, label: 'oil',                    color: '#8c564b'},
-          {id: 'natural_gas',                  column: 0, label: 'gas',                    color: '#7f7f7f'},
-          {id: 'solar',                        column: 0, label: 'solar',                  color: '#ffcc00'},
-          {id: 'wind',                         column: 0, label: 'wind',                   color: '#63A1C9'},
-          {id: 'biomass_products',             column: 0, label: 'biomass_waste_greengas', color: '#2ca02c'},
-          {id: 'geo_ambient',                  column: 0, label: 'geo_ambient',            color: '#787821'},
-          {id: 'water',                        column: 0, label: 'water',                  color: '#4465c6'},
-          {id: 'nuclear',                      column: 0, label: 'uranium',                color: '#ff7f0e'},
-          {id: 'imported_heat',                column: 0, label: 'imported_heat',          color: '#cc0000'},
-          {id: 'imported_electricity',         column: 0, label: 'imported_electricity',   color: '#1f77b4'},
-          {id: 'imported_hydrogen',            column: 0, label: 'imported_hydrogen',      color: '#87cfeb'},
-          {id: 'imported_ammonia',             column: 0, label: 'imported_ammonia',       color: '#00dba1'},
-          {id: 'electricity_prod',             column: 1, label: 'electricity_production', color: '#1f77b4'},
-          {id: 'hydrogen_prod',                column: 1, label: 'hydrogen_production',    color: '#87cfeb'},
-          {id: 'p2p',                          column: 2, label: 'p2p',                    color: '#a29bfe'},
-          {id: 'p2h',                          column: 2, label: 'p2h',                    color: '#6c5ce7'},
-          {id: 'p2g',                          column: 2, label: 'p2g',                    color: '#6c5ce7'},
-          {id: 'central_heat_prod',            column: 1, label: 'central_heat_production',color: '#9467bd'},
-          {id: 'households',                   column: 3, label: 'households',             color: '#4169E1'},
-          {id: 'buildings',                    column: 3, label: 'buildings',              color: '#ADD8E6'},
-          {id: 'transport',                    column: 3, label: 'transport',              color: '#8B0000'},
-          {id: 'bunkers',                      column: 3, label: 'bunkers',                color: '#8B4513'},
-          {id: 'industry',                     column: 3, label: 'industry',               color: '#A9A9A9'},
-          {id: 'feedstock',                    column: 3, label: 'feedstock',              color: '#013220'},
-          {id: 'agriculture',                  column: 3, label: 'agriculture',            color: '#FFD700'},
-          {id: 'energy',                       column: 3, label: 'energy',                 color: '#416B86'},
-          {id: 'other',                        column: 3, label: 'other',                  color: '#E07033'},
-          {id: 'export',                       column: 3, label: 'export',                 color: '#43464B'},
-          {id: 'conversion_losses',            column: 3, label: 'conversion_losses',      color: '#DCDCDC'},
-          {id: 'transport_losses',             column: 3, label: 'transport_losses',       color: '#DCDCDC'}
-        ]
-        links: [
-          {left: 'coal_and_derivatives',          right: 'electricity_prod', gquery: 'coal_and_derivatives_to_electricity_prod_in_sankey', color: '#252525'},
-          {left: 'oil_and_derivatives',           right: 'electricity_prod', gquery: 'oil_and_derivatives_to_electricity_prod_in_sankey', color: '#8c564b'},
-          {left: 'natural_gas',                   right: 'electricity_prod', gquery: 'natural_gas_to_electricity_prod_in_sankey', color: '#7f7f7f'},
-          {left: 'solar',                         right: 'electricity_prod', gquery: 'solar_to_electricity_prod_in_sankey', color: '#ffcc00'},
-          {left: 'wind',                          right: 'electricity_prod', gquery: 'wind_to_electricity_prod_in_sankey', color: '#63A1C9'},
-          {left: 'biomass_products',              right: 'electricity_prod', gquery: 'biomass_products_to_electricity_prod_in_sankey', color: '#2ca02c'},
-          {left: 'geo_ambient',                   right: 'electricity_prod', gquery: 'geo_ambient_to_electricity_prod_in_sankey', color: '#787821'},
-          {left: 'nuclear',                       right: 'electricity_prod', gquery: 'nuclear_to_electricity_prod_in_sankey', color: '#ff7f0e'},
-          {left: 'imported_electricity',          right: 'electricity_prod', gquery: 'imported_electricity_to_electricity_prod_in_sankey', color: '#1f77b4'},
-          {left: 'imported_hydrogen',             right: 'electricity_prod', gquery: 'imported_hydrogen_to_electricity_prod_in_sankey', color: '#87cfeb'},
-          {left: 'water',                         right: 'electricity_prod', gquery: 'water_to_electricity_prod_in_sankey', color: '#4465c6'},
-
-          {left: 'coal_and_derivatives',          right: 'hydrogen_prod',    gquery: 'coal_and_derivatives_to_hydrogen_prod_in_sankey', color: '#252525'},
-          {left: 'oil_and_derivatives',           right: 'hydrogen_prod',    gquery: 'oil_and_derivatives_to_hydrogen_prod_in_sankey', color: '#8c564b'},
-          {left: 'natural_gas',                   right: 'hydrogen_prod',    gquery: 'natural_gas_to_hydrogen_prod_in_sankey', color: '#7f7f7f'},
-          {left: 'solar',                         right: 'hydrogen_prod',    gquery: 'solar_to_hydrogen_prod_in_sankey', color: '#ffcc00'},
-          {left: 'wind',                          right: 'hydrogen_prod',    gquery: 'wind_to_hydrogen_prod_in_sankey', color: '#63A1C9'},
-          {left: 'biomass_products',              right: 'hydrogen_prod',    gquery: 'biomass_products_to_hydrogen_prod_in_sankey', color: '#2ca02c'},
-          {left: 'geo_ambient',                   right: 'hydrogen_prod',    gquery: 'geo_ambient_to_hydrogen_prod_in_sankey', color: '#787821'},
-          {left: 'nuclear',                       right: 'hydrogen_prod',    gquery: 'nuclear_to_hydrogen_prod_in_sankey', color: '#ff7f0e'},
-          {left: 'imported_electricity',          right: 'hydrogen_prod',    gquery: 'imported_electricity_to_hydrogen_prod_in_sankey', color: '#1f77b4'},
-          {left: 'imported_hydrogen',             right: 'hydrogen_prod',    gquery: 'hydrogen_import_to_hydrogen_prod_in_sankey', color: '#87cfeb'},
-          {left: 'imported_ammonia',              right: 'hydrogen_prod',    gquery: 'imported_ammonia_to_hydrogen_prod_in_sankey', color: '#00dba1'},
-          {left: 'water',                         right: 'hydrogen_prod',    gquery: 'water_to_hydrogen_prod_in_sankey', color: '#4465c6'},
-          {left: 'industry',                      right: 'hydrogen_prod',    gquery: 'industry_to_hydrogen_prod_in_sankey', color: '#27d3d3'},
-
-          {left: 'coal_and_derivatives',          right: 'central_heat_prod', gquery: 'coal_and_derivatives_to_central_heat_prod_in_sankey', color: '#252525'},
-          {left: 'oil_and_derivatives',           right: 'central_heat_prod', gquery: 'oil_and_derivatives_to_central_heat_prod_in_sankey', color: '#8c564b'},
-          {left: 'natural_gas',                   right: 'central_heat_prod', gquery: 'natural_gas_to_central_heat_prod_in_sankey', color: '#7f7f7f'},
-          {left: 'solar',                         right: 'central_heat_prod', gquery: 'solar_to_central_heat_prod_in_sankey', color: '#ffcc00'},
-          {left: 'wind',                          right: 'central_heat_prod', gquery: 'wind_to_central_heat_prod_in_sankey', color: '#63A1C9'},
-          {left: 'biomass_products',              right: 'central_heat_prod', gquery: 'biomass_products_to_central_heat_prod_in_sankey', color: '#2ca02c'},
-          {left: 'geo_ambient',                   right: 'central_heat_prod', gquery: 'geo_ambient_to_central_heat_prod_in_sankey', color: '#787821'},
-          {left: 'imported_heat',                 right: 'central_heat_prod', gquery: 'imported_heat_to_central_heat_prod_in_sankey', color: '#d62728'},
-          {left: 'nuclear',                       right: 'central_heat_prod', gquery: 'nuclear_to_central_heat_prod_in_sankey', color: '#ff7f0e'},
-          {left: 'water',                         right: 'central_heat_prod', gquery: 'water_to_central_heat_prod_in_sankey', color: '#4465c6'},
-          {left: 'industry',                      right: 'central_heat_prod', gquery: 'industry_to_central_heat_prod_in_sankey', color: '#d62728'},
-
-          {left: 'hydrogen_prod',                 right: 'electricity_prod',  gquery: 'hydrogen_prod_to_electricity_prod_in_sankey', color: '#87cfeb'},
-
-          {left: 'electricity_prod',              right: 'central_heat_prod', gquery: 'electricity_prod_to_central_heat_prod_in_sankey', color: '#1f77b4'},
-          {left: 'hydrogen_prod',                 right: 'central_heat_prod', gquery: 'hydrogen_prod_to_central_heat_prod_in_sankey', color: '#87cfeb'},
-
-          {left: 'electricity_prod',              right: 'households',        gquery: 'electricity_prod_to_households_in_sankey', color: '#1f77b4'},
-          {left: 'electricity_prod',              right: 'buildings',         gquery: 'electricity_prod_to_buildings_in_sankey', color: '#1f77b4'},
-          {left: 'electricity_prod',              right: 'transport',         gquery: 'electricity_prod_to_transport_in_sankey', color: '#1f77b4'},
-          {left: 'electricity_prod',              right: 'industry',          gquery: 'electricity_prod_to_industry_in_sankey', color: '#1f77b4'},
-          {left: 'electricity_prod',              right: 'feedstock',         gquery: 'electricity_prod_to_feedstock_in_sankey', color: '#1f77b4'},
-          {left: 'electricity_prod',              right: 'agriculture',       gquery: 'electricity_prod_to_agriculture_in_sankey', color: '#1f77b4'},
-          {left: 'electricity_prod',              right: 'energy',            gquery: 'electricity_prod_to_energy_in_sankey', color: '#1f77b4'},
-          {left: 'electricity_prod',              right: 'other',             gquery: 'electricity_prod_to_other_in_sankey', color: '#1f77b4'},
-          {left: 'electricity_prod',              right: 'export',            gquery: 'electricity_prod_to_export_in_sankey', color: '#1f77b4'},
-          {left: 'electricity_prod',              right: 'p2p',               gquery: 'electricity_prod_to_p2p_in_sankey', color: '#1f77b4'},
-          {left: 'electricity_prod',              right: 'p2h',               gquery: 'electricity_prod_to_p2h_in_sankey', color: '#1f77b4'},
-          {left: 'electricity_prod',              right: 'p2g',               gquery: 'electricity_prod_to_p2g_in_sankey', color: '#1f77b4'},
-
-          {left: 'electricity_prod',              right: 'households',        gquery: 'chp_heat_prod_to_households_in_sankey', color: '#d62728'},
-          {left: 'electricity_prod',              right: 'buildings',         gquery: 'chp_heat_prod_to_buildings_in_sankey', color: '#d62728'},
-          {left: 'electricity_prod',              right: 'transport',         gquery: 'chp_heat_prod_to_transport_in_sankey', color: '#d62728'},
-          {left: 'electricity_prod',              right: 'industry',          gquery: 'chp_heat_prod_to_industry_in_sankey', color: '#d62728'},
-          {left: 'electricity_prod',              right: 'feedstock',         gquery: 'chp_heat_prod_to_feedstock_in_sankey', color: '#d62728'},
-          {left: 'electricity_prod',              right: 'agriculture',       gquery: 'chp_heat_prod_to_agriculture_in_sankey', color: '#d62728'},
-          {left: 'electricity_prod',              right: 'energy',            gquery: 'chp_heat_prod_to_energy_in_sankey', color: '#d62728'},
-          {left: 'electricity_prod',              right: 'other',             gquery: 'chp_heat_prod_to_other_in_sankey', color: '#d62728'},
-
-          {left: 'electricity_prod',              right: 'conversion_losses', gquery: 'electricity_prod_to_conversion_loss_in_sankey', color: '#DCDCDC'},
-          {left: 'electricity_prod',              right: 'transport_losses',  gquery: 'electricity_prod_to_transport_loss_in_sankey', color: '#DCDCDC'},
-
-          {left: 'hydrogen_prod',                 right: 'households',       gquery: 'hydrogen_prod_to_households_in_sankey', color: '#87cfeb'},
-          {left: 'hydrogen_prod',                 right: 'buildings',        gquery: 'hydrogen_prod_to_buildings_in_sankey', color: '#87cfeb'},
-          {left: 'hydrogen_prod',                 right: 'transport',        gquery: 'hydrogen_prod_to_transport_in_sankey', color: '#87cfeb'},
-          {left: 'hydrogen_prod',                 right: 'industry',         gquery: 'hydrogen_prod_to_industry_in_sankey', color: '#87cfeb'},
-          {left: 'hydrogen_prod',                 right: 'feedstock',        gquery: 'hydrogen_prod_to_feedstock_in_sankey', color: '#87cfeb'},
-          {left: 'hydrogen_prod',                 right: 'agriculture',      gquery: 'hydrogen_prod_to_agriculture_in_sankey', color: '#87cfeb'},
-          {left: 'hydrogen_prod',                 right: 'energy',           gquery: 'hydrogen_prod_to_energy_in_sankey', color: '#87cfeb'},
-          {left: 'hydrogen_prod',                 right: 'other',            gquery: 'hydrogen_prod_to_other_in_sankey', color: '#87cfeb'},
-          {left: 'hydrogen_prod',                 right: 'bunkers',          gquery: 'hydrogen_prod_to_bunkers_in_sankey', color: '#87cfeb'},
-          {left: 'hydrogen_prod',                 right: 'export',           gquery: 'hydrogen_prod_to_export_in_sankey', color: '#87cfeb'},
-          {left: 'hydrogen_prod',                 right: 'conversion_losses',gquery: 'hydrogen_prod_to_conversion_loss_in_sankey', color: '#DCDCDC'},
-          {left: 'hydrogen_prod',                 right: 'transport_losses', gquery: 'hydrogen_prod_to_transport_loss_in_sankey', color: '#DCDCDC'},
-
-          {left: 'central_heat_prod',             right: 'households',        gquery: 'central_heat_prod_to_households_in_sankey', color: '#d62728'},
-          {left: 'central_heat_prod',             right: 'buildings',         gquery: 'central_heat_prod_to_buildings_in_sankey', color: '#d62728'},
-          {left: 'central_heat_prod',             right: 'transport',         gquery: 'central_heat_prod_to_transport_in_sankey', color: '#d62728'},
-          {left: 'central_heat_prod',             right: 'industry',          gquery: 'central_heat_prod_to_industry_in_sankey', color: '#d62728'},
-          {left: 'central_heat_prod',             right: 'feedstock',         gquery: 'central_heat_prod_to_feedstock_in_sankey', color: '#d62728'},
-          {left: 'central_heat_prod',             right: 'agriculture',       gquery: 'central_heat_prod_to_agriculture_in_sankey', color: '#d62728'},
-          {left: 'central_heat_prod',             right: 'energy',            gquery: 'central_heat_prod_to_energy_in_sankey', color: '#d62728'},
-          {left: 'central_heat_prod',             right: 'other',             gquery: 'central_heat_prod_to_other_in_sankey', color: '#d62728'},
-          {left: 'central_heat_prod',             right: 'conversion_losses', gquery: 'central_heat_prod_to_conversion_loss_in_sankey', color: '#DCDCDC'},
-          {left: 'central_heat_prod',             right: 'transport_losses',  gquery: 'central_heat_prod_to_transport_loss_in_sankey', color: '#DCDCDC'},
-
-          {left: 'p2p',                           right: 'electricity_prod',  gquery: 'p2p_to_electricity_prod_in_sankey', color: '#1f77b4'},
-          {left: 'p2p',                           right: 'conversion_losses', gquery: 'p2p_to_conversion_loss_in_sankey',  color: '#DCDCDC'},
-          {left: 'p2h',                           right: 'households',        gquery: 'p2h_to_households_in_sankey',       color: '#d62728'},
-          {left: 'p2h',                           right: 'industry',          gquery: 'p2h_to_industry_in_sankey',         color: '#d62728'},
-          {left: 'p2h',                           right: 'agriculture',       gquery: 'p2h_to_agriculture_in_sankey',      color: '#d62728'},
-          {left: 'p2h',                           right: 'conversion_losses', gquery: 'p2h_to_conversion_loss_in_sankey',  color: '#DCDCDC'},
-          {left: 'p2g',                           right: 'hydrogen_prod',     gquery: 'p2g_to_hydrogen_prod_in_sankey',    color: '#27d3d3'},
-          {left: 'p2g',                           right: 'conversion_losses', gquery: 'p2g_to_conversion_loss_in_sankey',  color: '#DCDCDC'},
-
-          {left: 'coal_and_derivatives',          right: 'households',       gquery: 'coal_and_derivatives_to_households_in_sankey', color: '#252525'},
-          {left: 'coal_and_derivatives',          right: 'buildings',        gquery: 'coal_and_derivatives_to_buildings_in_sankey', color: '#252525'},
-          {left: 'coal_and_derivatives',          right: 'transport',        gquery: 'coal_and_derivatives_to_transport_in_sankey', color: '#252525'},
-          {left: 'coal_and_derivatives',          right: 'industry',         gquery: 'coal_and_derivatives_to_industry_in_sankey', color: '#252525'},
-          {left: 'coal_and_derivatives',          right: 'feedstock',        gquery: 'coal_and_derivatives_to_feedstock_in_sankey', color: '#252525'},
-          {left: 'coal_and_derivatives',          right: 'agriculture',      gquery: 'coal_and_derivatives_to_agriculture_in_sankey', color: '#252525'},
-          {left: 'coal_and_derivatives',          right: 'energy',           gquery: 'coal_and_derivatives_to_energy_in_sankey', color: '#252525'},
-          {left: 'coal_and_derivatives',          right: 'other',            gquery: 'coal_and_derivatives_to_other_in_sankey', color: '#252525'},
-          {left: 'coal_and_derivatives',          right: 'export',           gquery: 'coal_and_derivatives_to_export_in_sankey', color: '#252525'},
-          {left: 'coal_and_derivatives',          right: 'transport_losses', gquery: 'coal_and_derivatives_to_transport_losses_in_sankey', color: '#252525'},
-
-          {left: 'oil_and_derivatives',           right: 'households',       gquery: 'oil_and_derivatives_to_households_in_sankey', color: '#8c564b'},
-          {left: 'oil_and_derivatives',           right: 'buildings',        gquery: 'oil_and_derivatives_to_buildings_in_sankey', color: '#8c564b'},
-          {left: 'oil_and_derivatives',           right: 'transport',        gquery: 'oil_and_derivatives_to_transport_in_sankey', color: '#8c564b'},
-          {left: 'oil_and_derivatives',           right: 'bunkers',          gquery: 'oil_and_derivatives_to_bunkers_in_sankey', color: '#8c564b'},
-          {left: 'oil_and_derivatives',           right: 'industry',         gquery: 'oil_and_derivatives_to_industry_in_sankey', color: '#8c564b'},
-          {left: 'oil_and_derivatives',           right: 'feedstock',        gquery: 'oil_and_derivatives_to_feedstock_in_sankey', color: '#8c564b'},
-          {left: 'oil_and_derivatives',           right: 'agriculture',      gquery: 'oil_and_derivatives_to_agriculture_in_sankey', color: '#8c564b'},
-          {left: 'oil_and_derivatives',           right: 'energy',           gquery: 'oil_and_derivatives_to_energy_in_sankey', color: '#8c564b'},
-          {left: 'oil_and_derivatives',           right: 'other',            gquery: 'oil_and_derivatives_to_other_in_sankey', color: '#8c564b'},
-          {left: 'oil_and_derivatives',           right: 'export',           gquery: 'oil_and_derivatives_to_export_in_sankey', color: '#8c564b'},
-          {left: 'oil_and_derivatives',           right: 'transport_losses', gquery: 'oil_and_derivatives_to_transport_losses_in_sankey', color: '#8c564b'},
-
-          {left: 'natural_gas',                   right: 'households',       gquery: 'natural_gas_to_households_in_sankey', color: '#7f7f7f'},
-          {left: 'natural_gas',                   right: 'buildings',        gquery: 'natural_gas_to_buildings_in_sankey', color: '#7f7f7f'},
-          {left: 'natural_gas',                   right: 'transport',        gquery: 'natural_gas_to_transport_in_sankey', color: '#7f7f7f'},
-          {left: 'natural_gas',                   right: 'bunkers',          gquery: 'natural_gas_to_bunkers_in_sankey', color: '#7f7f7f'},
-          {left: 'natural_gas',                   right: 'industry',         gquery: 'natural_gas_to_industry_in_sankey', color: '#7f7f7f'},
-          {left: 'natural_gas',                   right: 'feedstock',        gquery: 'natural_gas_to_feedstock_in_sankey', color: '#7f7f7f'},
-          {left: 'natural_gas',                   right: 'agriculture',      gquery: 'natural_gas_to_agriculture_in_sankey', color: '#7f7f7f'},
-          {left: 'natural_gas',                   right: 'energy',           gquery: 'natural_gas_to_energy_in_sankey', color: '#7f7f7f'},
-          {left: 'natural_gas',                   right: 'other',            gquery: 'natural_gas_to_other_in_sankey', color: '#7f7f7f'},
-          {left: 'natural_gas',                   right: 'export',           gquery: 'natural_gas_to_export_in_sankey', color: '#7f7f7f'},
-          {left: 'natural_gas',                   right: 'transport_losses', gquery: 'natural_gas_to_transport_losses_in_sankey', color: '#7f7f7f'},
-
-          {left: 'solar',                         right: 'households',       gquery: 'solar_to_households_in_sankey', color: '#ffcc00'},
-          {left: 'solar',                         right: 'buildings',        gquery: 'solar_to_buildings_in_sankey', color: '#ffcc00'},
-          {left: 'solar',                         right: 'transport',        gquery: 'solar_to_transport_in_sankey', color: '#ffcc00'},
-          {left: 'solar',                         right: 'energy',           gquery: 'solar_to_energy_in_sankey', color: '#ffcc00'},
-          {left: 'solar',                         right: 'industry',         gquery: 'solar_to_industry_in_sankey', color: '#ffcc00'},
-          {left: 'solar',                         right: 'agriculture',      gquery: 'solar_to_agriculture_in_sankey', color: '#ffcc00'},
-          {left: 'solar',                         right: 'other',            gquery: 'solar_to_other_in_sankey', color: '#ffcc00'},
-
-          #{left: 'wind',                          right: 'households',       gquery: 'wind_to_households_in_sankey', color: '#0080ff'},
-          #{left: 'wind',                          right: 'buildings',        gquery: 'wind_to_buildings_in_sankey', color: '#0080ff'},
-          #{left: 'wind',                          right: 'transport',        gquery: 'wind_to_transport_in_sankey', color: '#0080ff'},
-          #{left: 'wind',                          right: 'industry',         gquery: 'wind_to_industry_in_sankey', color: '#0080ff'},
-          #{left: 'wind',                          right: 'agriculture',      gquery: 'wind_to_agriculture_in_sankey', color: '#0080ff'},
-          #{left: 'wind',                          right: 'other',            gquery: 'wind_to_other_in_sankey', color: '#0080ff'},
-
-          {left: 'biomass_products',              right: 'households',       gquery: 'biomass_products_to_households_in_sankey', color: '#2ca02c'},
-          {left: 'biomass_products',              right: 'buildings',        gquery: 'biomass_products_to_buildings_in_sankey', color: '#2ca02c'},
-          {left: 'biomass_products',              right: 'transport',        gquery: 'biomass_products_to_transport_in_sankey', color: '#2ca02c'},
-          {left: 'biomass_products',              right: 'bunkers',          gquery: 'biomass_products_to_bunkers_in_sankey', color: '#2ca02c'},
-          {left: 'biomass_products',              right: 'industry',         gquery: 'biomass_products_to_industry_in_sankey', color: '#2ca02c'},
-          {left: 'biomass_products',              right: 'feedstock',        gquery: 'biomass_products_to_feedstock_in_sankey', color: '#2ca02c'},
-          {left: 'biomass_products',              right: 'agriculture',      gquery: 'biomass_products_to_agriculture_in_sankey', color: '#2ca02c'},
-          {left: 'biomass_products',              right: 'other',            gquery: 'biomass_products_to_other_in_sankey', color: '#2ca02c'},
-          {left: 'biomass_products',              right: 'export',           gquery: 'biomass_products_to_export_in_sankey', color: '#2ca02c'},
-          {left: 'biomass_products',              right: 'transport_losses', gquery: 'biomass_products_to_transport_losses_in_sankey', color: '#2ca02c'},
-
-          {left: 'imported_ammonia',              right: 'households',       gquery: 'imported_ammonia_to_households_in_sankey', color: '#00dba1'},
-          {left: 'imported_ammonia',              right: 'buildings',        gquery: 'imported_ammonia_to_buildings_in_sankey', color: '#00dba1'},
-          {left: 'imported_ammonia',              right: 'transport',        gquery: 'imported_ammonia_to_transport_in_sankey', color: '#00dba1'},
-          {left: 'imported_ammonia',              right: 'bunkers',          gquery: 'imported_ammonia_to_bunkers_in_sankey', color: '#00dba1'},
-          {left: 'imported_ammonia',              right: 'industry',         gquery: 'imported_ammonia_to_industry_in_sankey', color: '#00dba1'},
-          {left: 'imported_ammonia',              right: 'energy',           gquery: 'imported_ammonia_to_energy_in_sankey', color: '#00dba1'},
-          {left: 'imported_ammonia',              right: 'feedstock',        gquery: 'imported_ammonia_to_feedstock_in_sankey', color: '#00dba1'},
-          {left: 'imported_ammonia',              right: 'agriculture',      gquery: 'imported_ammonia_to_agriculture_in_sankey', color: '#00dba1'},
-          {left: 'imported_ammonia',              right: 'other',            gquery: 'imported_ammonia_to_other_in_sankey', color: '#00dba1'},
-          {left: 'imported_ammonia',              right: 'export',           gquery: 'imported_ammonia_to_export_in_sankey', color: '#00dba1'},
-
-          #{left: 'geo_ambient',                   right: 'households',       gquery: 'geo_ambient_to_households_in_sankey', color: '#2ca02c'},
-          #{left: 'geo_ambient',                   right: 'buildings',        gquery: 'geo_ambient_to_buildings_in_sankey', color: '#2ca02c'},
-          #{left: 'geo_ambient',                   right: 'transport',        gquery: 'geo_ambient_to_transport_in_sankey', color: '#2ca02c'},
-          #{left: 'geo_ambient',                   right: 'industry',         gquery: 'geo_ambient_to_industry_in_sankey', color: '#2ca02c'},
-          #{left: 'geo_ambient',                   right: 'agriculture',      gquery: 'geo_ambient_to_agriculture_in_sankey', color: '#2ca02c'},
-          #{left: 'geo_ambient',                   right: 'other',            gquery: 'geo_ambient_to_other_in_sankey', color: '#2ca02c'},
-
-        ]
     liquid_fuels:
       data:
         nodes: [
@@ -1073,7 +786,6 @@ D3.sankey =
           {id: 'chemical_fertilizer',             column: 1, label: 'chemical_fertilizer',       color: '#A0522D'},
           {id: 'fischer_tropsch',                 column: 1, label: 'fischer_tropsch',           color: '#696969'},
           {id: 'methanol_synthesis',              column: 1, label: 'methanol_synthesis',        color: '#708090'},
-          {id: 'pyrolysis',                       column: 1, label: 'pyrolysis',                 color: '#556B2F'},
           {id: 'pyrolysis_fractionation',         column: 1, label: 'pyrolysis_fractionation',   color: '#556B2F'},
           {id: 'methanol_to_jet',                 column: 1, label: 'methanol_to_jet',           color: '#696969'},
           {id: 'hvo_bio_kerosene',                column: 1, label: 'hvo_bio_kerosene',          color: '#2E8B57'},
@@ -1356,7 +1068,6 @@ D3.sankey =
           {id: 'chps',                            column: 1, label: 'chps',                           color: '#9467bd'},
           {id: 'backup_heater',                   column: 1, label: 'backup_heater',                  color: '#9467bd'},
           {id: 'agriculture',         column: 2, label: 'agriculture',                    color: '#FFD700'},
-          {id: 'agriculture',  column: 2, label: 'agriculture',                    color: '#FFD700'},
           {id: 'electricity_grid_right',          column: 2, label: 'electricity_grid',               color: '#1f77b4'},
           {id: 'wasted_heat',                     column: 2, label: 'wasted_heat',                    color: '#d62728'},
           {id: 'conversion_losses',               column: 2, label: 'losses',              color: '#DCDCDC'}
@@ -1520,11 +1231,7 @@ D3.sankey =
       ]
 
     value: =>
-      if @gquery
-        x = if @view.use_present
-          @gquery.present_value()
-        else
-          @gquery.future_value()
+      x = @gquery.future_value() if @gquery
       if (_.isNumber(x))
         # Assume 0 for very small values below 10e-12
         if (Math.abs(x) < 1e-12)
@@ -1547,30 +1254,21 @@ D3.sankey =
     initialize: ->
       @series = @model.series
       @key = @model.get('key')
-      # ugly but simple and effective. If the chart key name ends with _2010
-      # then the chart will be identical to the corresponding 2050 chart but
-      # will be using the present values. Otherwise we can add an extra db
-      # column.
-      if @key.match(/_2010/)
-        k = @key.replace /_2010/, ''
-        @use_present = true
-      else
-        k = @key
       @node_map = {}
-      @node_list = _.map D3.sankey.charts[k].data.nodes, (n) =>
+      @node_list = _.map D3.sankey.charts[@key].data.nodes, (n) =>
         node = new D3.sankey.Node(_.extend n, view: this)
         @node_map[n.id] = node
         node
 
       @nodes_excluding_loss = _.reject @node_list, (n) -> n.id == 'loss'
 
-      @link_list = _.map D3.sankey.charts[k].data.links, (l) =>
+      @link_list = _.map D3.sankey.charts[@key].data.links, (l) =>
         new D3.sankey.Link(_.extend l, view: this)
 
       # Preprocess: For liquid_fuels, reorder each node's left_links so
       # that incoming links are stacked according to the order of nodes
       # in the previous column. This minimizes crossings for all columns.
-      if k == 'liquid_fuels'
+      if @key == 'liquid_fuels'
         # Build per-column order maps, preserving @node_list order
         column_nodes = {}
         for node in @node_list

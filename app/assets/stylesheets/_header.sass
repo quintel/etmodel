@@ -258,6 +258,25 @@ header.main-header
       background: rgba(255, 255, 255, 0.15)
       color: white
 
+// As the window narrows, items drop out in steps so nothing slides off the right edge; the logo always stays.
+// The widths fit the longest case (Dutch), with room for a scrollbar and a version name like "2025-01".
+header.main-header
+  @media screen and (max-width: 830px)
+    .help, .apps, .language
+      display: none
+  @media screen and (max-width: 700px)
+    .logo .dropdown
+      display: none
+  @media screen and (max-width: 520px)
+    .sign-up
+      display: none
+  @media screen and (max-width: 495px)
+    .my-scenarios
+      display: none
+  @media screen and (max-width: 400px)
+    .my-account, .sign-in
+      display: none
+
 // Small label at the top of every header menu.
 .dropdown-menu .menu-section
   color: darken($landing-grey, 8%)

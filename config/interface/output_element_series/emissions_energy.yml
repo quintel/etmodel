@@ -1,0 +1,49 @@
+---
+- label: energetic_energy_co2
+  color: "#aaa69d"
+  order_by: 1
+  group:
+  show_at_first:
+  is_target_line: false
+  target_line_position:
+  gquery: energetic_energy_co2_for_emissions_energy_chart
+  is_1990: false
+  dependent_on:
+  output_element_key: emissions_energy
+  key: energetic_energy_co2_emissions_energy
+- label: energetic_energy_other_ghg
+  color: "#e55039"
+  order_by: 2
+  group:
+  show_at_first:
+  is_target_line: false
+  target_line_position:
+  gquery: energetic_energy_other_ghg_for_emissions_energy_chart
+  is_1990: false
+  dependent_on:
+  output_element_key: emissions_energy
+  key: energetic_energy_other_ghg_emissions_energy
+- label: non_energetic_energy_co2
+  color: "#e58e26"
+  order_by: 3
+  group:
+  show_at_first:
+  is_target_line: false
+  target_line_position:
+  gquery: non_energetic_energy_co2_for_emissions_energy_chart
+  is_1990: false
+  dependent_on:
+  output_element_key: emissions_energy
+  key: non_energetic_energy_co2_emissions_energy
+- label: non_energetic_energy_other_ghg
+  color: "#3c6382"
+  order_by: 4
+  group:
+  show_at_first:
+  is_target_line: false
+  target_line_position:
+  gquery: non_energetic_energy_other_ghg_for_emissions_energy_chart
+  is_1990: false
+  dependent_on:
+  output_element_key: emissions_energy
+  key: non_energetic_energy_other_ghg_emissions_energy

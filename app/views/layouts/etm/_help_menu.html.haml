@@ -1,0 +1,23 @@
+-# Help and about links, with Privacy and Terms as fine print. Replaces the former "About" and "Collaborate" menus.
+- sections = []
+- help = [{ name: t('app_nav.documentation'), url: 'https://docs.energytransitionmodel.com' }, { name: t('app_nav.releases'), url: releases_url }]
+- help << { name: t('app_nav.contact_us'), url: 'https://my.energytransitionmodel.com/contact' } if Settings.feedback_email
+- sections << { title: t('app_nav.help'), links: help }
+- sections << { title: t('app_nav.about_section'), links: [{ name: t('app_nav.about_etm'), url: about_path }, { name: t('app_nav.development'), url: development_path }] }
+
+.dropdown
+  %button#help-button.nav-link.icon-button{ aria: { expanded: 'false', label: t('app_nav.help') }, title: t('app_nav.help'), data: { toggle: 'dropdown' }, type: 'button' }
+    %span.fa.fa-question-circle
+  .dropdown-menu.dropdown-menu-right.apps-menu.help-menu{ 'aria-labelledby': 'help-button' }
+    %ul
+      - sections.each do |section|
+        %li.menu-section= section[:title]
+        - section[:links].each do |link|
+          - external = link[:url].start_with?('http')
+          %li
+            %a.app-link{ href: link[:url], target: (external ? '_blank' : nil), rel: (external ? 'noopener noreferrer' : nil) }
+              %span.app-name= link[:name]
+      %li.menu-legal
+        = link_to t('footer.privacy'), my_etm_path('privacy')
+        %span{ 'aria-hidden': 'true' } ·
+        = link_to t('footer.terms'), my_etm_path('terms')

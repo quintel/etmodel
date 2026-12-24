@@ -1,0 +1,12 @@
+-# Account menu behind the head icon.
+.dropdown
+  %button#my-account-button.nav-link.icon-button{ aria: { expanded: 'false', label: t('app_nav.account') }, title: t('app_nav.account'), data: { toggle: 'dropdown' }, type: 'button' }
+    %span.fa.fa-user
+  .dropdown-menu.dropdown-menu-right.apps-menu.help-menu.account-menu{ 'aria-labelledby': 'my-account-button' }
+    %ul
+      %li.menu-section= t('app_nav.account')
+      %li.account-who
+        %span.app-description= current_user.name
+        %span.app-description= current_user.email
+      %li= link_to t('app_nav.account_settings'), my_etm_path('identity'), class: 'app-link'
+      %li= link_to t('header.sign_out'), sign_out_path, class: 'app-link', method: :post

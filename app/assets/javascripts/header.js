@@ -2,7 +2,7 @@
 (function (window) {
   var DropdownView = Backbone.View.extend({
     events: {
-      'click .dropdown-item': 'onClickItem',
+      'click .dropdown-item, .app-link': 'onClickItem',
     },
 
     constructor: function () {

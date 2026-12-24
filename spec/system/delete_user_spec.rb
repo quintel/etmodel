@@ -22,7 +22,7 @@ RSpec.describe 'Deleting a user', type: :system, vcr: true do
 
       visit '/'
 
-      expect(page).to have_css('#my-account-button', text: user.name)
+      expect(page).to have_css('#my-account-button')
       expect(page).not_to have_css('.user-settings .sign-in', text: 'Log in')
 
       user.destroy

@@ -2,7 +2,6 @@ $header-font-size: 0.875rem
 $header-item-padding: 0.75rem 1rem 0.625rem
 $header-item-line-height: 19px
 $header-height: 57px
-$app-nav-offset: 3px
 
 header.main-header
   align-items: center
@@ -54,7 +53,7 @@ header.main-header
       font-weight: 400
       color: #fff
       border: 1px solid #b4bcff
-      padding: 0.35rem 0.9rem
+      padding: 0 0.9rem
       border-radius: 50rem
       span.fa
         margin-top: 2px
@@ -73,19 +72,14 @@ header.main-header
         font-weight: 600
 
     .dropdown-menu.version-dropdown
-      background: white
       color: $landing-text-color
       min-width: 17rem
       padding: 0
       &::before
-        background: white
         right: calc(0.9rem + 1px)
 
-      .version-title
-        color: darken($landing-grey, 8%)
-        font-size: 0.8125rem
-        font-weight: 500
-        padding: 1rem 1.25rem 0.25rem
+      .menu-section
+        padding: 0.75rem 1.25rem 0.25rem
 
       ul
         list-style: none
@@ -94,19 +88,13 @@ header.main-header
 
       a.version-option
         align-items: baseline
-        border-radius: 5px
         color: $landing-text-color
         column-gap: 0.5rem
         display: grid
         grid-template-columns: 1rem 1fr auto
         padding: 0.375rem 0.5rem
-        transition: background 0.15s ease-in
         white-space: nowrap
-        &:hover
-          background: lighten($landing-border-color, 12%)
-          text-decoration: none
         &.current
-          background: $light-blue
           color: $landing-blue
         .fa-check
           color: $landing-blue
@@ -144,7 +132,7 @@ header.main-header
 
 
 
-  .user-settings, .app-nav
+  .user-settings
     display: flex
     flex-direction: row
     flex-wrap: nowrap
@@ -152,38 +140,30 @@ header.main-header
     margin: 0
     padding: 0
 
-  .app-nav
-    border-left: 1px solid rgba(255, 255, 255, 0.2)
-    margin-left: 0.25rem
-    margin-top: $app-nav-offset
-    padding-left: 0.5rem
-    // Compensate for the offset above, which moves each menu's .dropdown down by half as much.
-    .dropdown-menu
-      top: calc(50% + (#{$header-height} - #{$app-nav-offset}) / 2)
-
   .logo
     align-items: center
     display: flex
     padding: 0 1rem
 
-  // Links and buttons in the main navbar.
+  // Links and buttons in the main navbar, all with the same height.
   .nav-link
+    align-items: center
     background: none
     border: none
     color: #fff
     cursor: pointer
-    display: block
+    display: flex
     font-size: 0.875rem
     font-weight: 500
+    height: 2.25rem
     line-height: 20px
-    padding: 0.35rem 0.5rem
+    padding: 0 0.5rem
     &:hover
       color: rgba(255, 255, 255, 0.8)
       text-decoration: none
     &:focus:not(:focus-visible)
       outline: 0
   .dropdown-menu
-    background: $landing-background-color
     top: calc(50% + #{$header-height} / 2)
 
   .survey-item button
@@ -196,28 +176,14 @@ header.main-header
       display: inline-block
       margin-right: 0.125rem
 
-  // Special styles for the rounded pills used for "My Scenarios" and "My Account"
-  .my-scenarios
-    padding-right: 0
-    a
-      border-top-left-radius: 50rem
-      border-bottom-left-radius: 50rem
-  .my-account
-    margin-left: 1px !important
-    padding-left: 0
-    button
-      border-top-right-radius: 50rem
-      border-bottom-right-radius: 50rem
-  .sign-in, .sign-up, .my-account, .my-scenarios
+  .sign-in, .sign-up, .my-scenarios
     white-space: nowrap
-  .sign-in button, .sign-up a
+
+  .my-scenarios a, .sign-up a
     border-radius: 50rem
+    padding: 0 0.9rem
 
-  .my-scenarios a, .my-account button, .sign-in button, .sign-up a
-    padding: 0.35rem 0.9rem
-    margin: 0
-
-  .my-scenarios a, .my-account button, .sign-in button
+  .my-scenarios a, .my-account button
     background: rgba(255, 255, 255, 0.1)
     &:hover
       background: rgba(255, 255, 255, 0.15)
@@ -227,7 +193,7 @@ header.main-header
     &:hover
       box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.2)
 
-  .logo, .locale, .my-scenarios, .my-account, .sign-in
+  .logo, .my-scenarios, .my-account, .sign-in
     &:hover
       color: white
       text-decoration: none
@@ -235,27 +201,16 @@ header.main-header
     &:focus:not(:focus-visible)
       outline: 0
 
-    &.locale
-      font-weight: normal
-
-      .fa
-        vertical-align: middle
-        margin: 2px 5px 0 6px
-
-    #locale-button
-      display: flex
-      flex-wrap: nowrap
-
   .logo
     padding-left: 1rem
     padding-right: 1rem
 
-  .locale, .my-account
-    height: 100%
-
   .user-settings .dropdown-menu img
     margin: -4px 0 0
     vertical-align: middle
+  // App icons in the apps menu sit in a centred tile, so they must not get the offset above.
+  .user-settings .apps-menu .app-icon img
+    margin: 0
 
   .dropdown-item
     color: #444
@@ -264,110 +219,189 @@ header.main-header
   .fa
     font-size: 16px
 
-// Dropdown containing content for Learn and Collaborate
+// Help (?) and apps menus in the top right, replacing the About, Features and Collaborate menus.
 
-.app-nav .dropdown > button
-  padding: 0.75rem 0.675rem
-  margin: -0.4rem 0
-  &[aria-expanded="true"]
-    color: white
-
-.dropdown-menu.learn-dropdown
-  padding: 1.5rem 4rem 1.5rem 2rem
-  min-width: 160px
-  white-space: nowrap
-
-  .extras
-    margin-top: 1rem
-    padding-top: 0
-    .section
-      padding-top: 0
-    li.learn-section
-      margin-top: 0
-    a
-      color: #374151
-      font-weight: normal
-
-  strong
+header.main-header
+  // Vertically centre every item on the right.
+  .user-settings
     align-items: center
-    display: flex
-    font-size: 1.125rem
-    font-weight: 500
-    margin-bottom: 0.5rem
+    height: 100%
 
-    svg
-      border-radius: 4px
+  .help, .language, .apps, .my-account
+    height: 100%
+    margin-left: 0.25rem
+    .dropdown
+      align-items: center
+      display: flex
+      height: 100%
+    .dropdown-menu
+      top: calc(50% + #{$header-height} / 2)
+
+  // Rows of every header menu: the version picker and the help, apps, language and account menus.
+  a.version-option, a.app-link
+    border-radius: 5px
+    transition: background 0.15s ease-in
+    &:hover
+      background: lighten($landing-border-color, 12%)
+      text-decoration: none
+    &.current
+      background: $light-blue
+
+  .nav-link.icon-button
+    border-radius: 50%
+    justify-content: center
+    padding: 0
+    width: 2.25rem
+    .fa
+      font-size: 18px
+    &:hover, &.active
+      background: rgba(255, 255, 255, 0.15)
       color: white
-      height: 1.25rem
-      margin-right: 0.5rem
-      padding: 0.25rem
-      width: 1.25rem
+
+// As the window narrows, items drop out in steps so nothing slides off the right edge; the logo always stays.
+// The widths fit the longest case (Dutch), with room for a scrollbar and a version name like "2025-01".
+header.main-header
+  @media screen and (max-width: 830px)
+    .help, .apps, .language
+      display: none
+  @media screen and (max-width: 700px)
+    .logo .dropdown
+      display: none
+  @media screen and (max-width: 520px)
+    .sign-up
+      display: none
+  @media screen and (max-width: 495px)
+    .my-scenarios
+      display: none
+  @media screen and (max-width: 400px)
+    .my-account, .sign-in
+      display: none
+
+// Small label at the top of every header menu.
+.dropdown-menu .menu-section
+  color: darken($landing-grey, 8%)
+  font-size: 0.6875rem
+  font-weight: 500
+  letter-spacing: 0.06em
+  line-height: 1.3
+  padding: 0.25rem 0.625rem
+  text-transform: uppercase
+
+// The help menu shares the apps menu styling, with plain rows and a second section.
+.dropdown-menu.apps-menu.help-menu
+  width: 15rem
+
+  li.menu-section:not(:first-child)
+    border-top: 1px solid $landing-border-color
+    margin-top: 0.375rem
+    padding-top: 0.625rem
+
+  li
+    line-height: 1.3
+
+  li.menu-legal
+    border-top: 1px solid $landing-border-color
+    color: $landing-grey
+    display: flex
+    font-size: 0.75rem
+    gap: 0.375rem
+    margin-top: 0.375rem
+    padding: 0.5rem 0.625rem 0.25rem
+    a
+      color: $landing-grey
+      &:hover
+        color: #1f2937
+
+  a.app-link
+    font-weight: 500
+    padding: 0.3125rem 0.625rem
+
+  .app-name
+    font-weight: 500
+
+// Account menu behind the head icon, and the language menu. Same rows as the help menu.
+.dropdown-menu.apps-menu.account-menu
+  .account-who
+    padding: 0.375rem 0.625rem 0.5rem
+    .app-description
+      display: block
+
+a.app-link.language-option
+  .app-check
+    margin-left: auto
+  &.current .app-name
+    font-weight: 500
+
+.dropdown-menu.apps-menu.language-menu
+  width: 10rem
+
+.dropdown-menu.apps-menu
+  // Set the text colour explicitly: the header's hover styles turn inherited text white.
+  color: #1f2937
+  padding: 0.5rem
+  width: 21rem
 
   ul
+    list-style: none
     margin: 0
     padding: 0
-    list-style: none
-    li.learn-section
-      align-items: center
-      color: #6b7280
-      display: flex
-      font-size: 0.8125rem
-      font-weight: 500
-      margin-top: 1rem
-      padding-left: 0.25rem
-      text-transform: uppercase
-      svg
-        height: 1.25rem
-        margin-left: -2rem
-        width: 1.25rem
-        margin-right: 0.75rem
-    a
-      color: #1f2937
-      font-weight: 500
-      display: inline-flex
-      align-items: center
-      padding: 0.125rem 0.25rem
-      svg.dash
-        width: 1.25rem
-        height: 1.25rem
-        margin-left: -2rem
-        margin-right: 0.75rem
-        opacity: 0.5
-        display: none
-      svg.external
-        width: 1rem
-        height: 1rem
-        margin-left: 0.25rem
 
-  &.about, &.features, &.development
-    li.learn-section, svg.external
-      color: $landing-grey
-    strong, a svg
+  a.app-link
+    align-items: center
+    color: #1f2937
+    display: flex
+    gap: 0.75rem
+    padding: 0.5rem 0.625rem
+    &.current .app-name
+      color: $landing-blue
+
+  .app-icon
+    align-items: center
+    background: white
+    border: 1px solid $landing-border-color
+    border-radius: 6px
+    display: flex
+    flex: none
+    height: 2rem
+    justify-content: center
+    width: 2rem
+    // Block-level, fixed-size icons so images and font icons centre the same way.
+    // Reset the header's "dropdown-menu img" rule (margin-top: -4px), which pushed the icons up.
+    img
+      display: block
+      height: 1.25rem
+      margin: 0
+      object-fit: contain
+      vertical-align: middle
+      width: 1.25rem
+    .fa
       color: $landing-green
-    strong svg
-      background: $landing-green
+      display: block
+      font-size: 16px
+      line-height: 1
+      margin: 0
+      text-align: center
+      width: 1.25rem
 
-  &.about
-    left: -7rem
-    transform-origin: 12rem center
-    &::before
-      left: 9rem
+  .app-text
+    display: flex
+    flex: 1 1 auto
+    flex-direction: column
+    min-width: 0
 
-  &.features
-    left: -5rem
-    transform-origin: 7rem center
-    &::before
-      left: 7.5rem
+  .app-name
+    font-weight: 500
 
-  &.development
-    left: -5rem
-    transform-origin: 13rem center
-    &::before
-      left: 8rem
+  .app-description
+    color: $landing-grey
+    font-size: 0.8125rem
+    overflow: hidden
+    text-overflow: ellipsis
+    white-space: nowrap
 
-  &:not(.extras) .section
-    // Fade to white at the top so that the arrow from the dialog doesn't look out of place.
-    background-image: linear-gradient(white, transparent 2rem)
+  .app-check
+    color: $landing-blue
+    font-size: 0.875rem
 
 // Scenario Sub-Nav
 //
@@ -427,8 +461,6 @@ header.main-header
     position: relative
     .dropdown-menu
       background: $light-blue
-      &::before
-        background: $light-blue
   .save-scenario, .save-scenario-as, .scenario-actions, .sign-in-to-save
     border: none
     border-left: 2px solid #fff
@@ -501,7 +533,7 @@ header.main-header
 
   // Rotated square: borders on its top and left sides continue the menu's border.
   &:before
-    background: #F6FFF1
+    background: inherit
     border: 1px solid $landing-border-color
     border-bottom: none
     border-radius: 2px
@@ -529,7 +561,7 @@ header.main-header
     padding: 0
 
   // Items which will have a divider above them.
-  li.sep-above, li.sep
+  li.sep-above
     border-top: 1px solid rgba(0, 0, 0, 0.15)
     margin-top: 0.5rem
     padding-top: 0.5rem

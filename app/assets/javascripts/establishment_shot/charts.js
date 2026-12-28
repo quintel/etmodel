@@ -32,7 +32,7 @@ EstablishmentShot.Charts = (function () {
             ],
             [
                 '#e55039',
-                '#b8e994'
+                '#f6b93b'
             ],
             [
                 '#60a3bc',

@@ -5,25 +5,28 @@ nl:
       short_description:
       description: |
         Stel hier de niet-energetische CO<sub>2</sub>- en de overige broeikasgasemissies van
-        landbouw in. Deze emissies omvatten broeikasgassen door energiegebruik van machines en
-        kassen, methaan (CH<sub>4</sub>) van landbouwdieren en mest, lachgas (N<sub>2</sub>O) door
+        landbouw in. Niet-energetische emissies omvatten onder andere methaan
+        (CH<sub>4</sub>) van landbouwdieren en mest, lachgas (N<sub>2</sub>O) door
         landbewerking en CO<sub>2</sub> door het gebruik van kalk.
+        Energetische overige broeikasgasemissies ontstaan door het energiegebruik van bijvoorbeeld
+        machines en kassen.
     other_emissions_overview:
       title: Overzicht
       short_description:
       description: |
         Het ETM rekent automatisch uit hoeveel CO<sub>2</sub> er wordt uitgestoten door het gebruik
         van energie. Naast deze CO<sub>2</sub> zijn er nog andere bronnen die leiden tot uitstoot van
-        broeikasgassen (BKG). In deze sectie stel je deze ‘overige’ emissies per sector in, in kton
-        per jaar in het toekomstjaar. Ze zijn op te delen in de volgende groepen:
-        <ul><li>Andere broeikasgassen die vrijkomen door energiegebruik, zoals methaan
-        (CH<sub>4</sub>) of lachgas (N<sub>2</sub>O)</li>
+        broeikasgassen (BKG). In deze sectie kunnen deze ‘overige’ emissies per sector worden
+        ingesteld, in kton per jaar in het toekomstjaar. Ze zijn op te delen in de volgende
+        groepen:
+        <ul><li>Overige broeikasgassen die vrijkomen door energiegebruik, zoals methaan
+        (CH<sub>4</sub>) of lachgas (N<sub>2</sub>O).</li>
         <li>CO<sub>2</sub>-uitstoot door niet-energetische activiteiten, zoals de productie van
-        cement of indirecte emissies</li>
-        <li>Andere broeikasgassen die vrijkomen door niet-energetische activiteiten, zoals
-        methaanuitstoot van mest</li></ul><br/>
+        cement of indirecte emissies.</li>
+        <li>Overige broeikasgassen die vrijkomen door niet-energetische activiteiten, zoals
+        methaanuitstoot van mest.</li></ul><br/>
         Meer informatie is te vinden in de
-        <a href="https://docs.energytransitionmodel.com/main/direct-emissions"
+        <a href="https://docs.energytransitionmodel.com/main/greenhouse-gases"
         target="_blank">documentatie</a>.
     other_emissions_built_environment:
       title: Gebouwde omgeving
@@ -39,8 +42,9 @@ nl:
       title: Industrie
       short_description:
       description: |
-        Stel hier de niet-energetische CO<sub>2</sub>- en de overige broeikasgasemissies van
-        industrie in.
+        Stel hier de niet-energetische CO<sub>2</sub>- en de overige broeikasgasemissies per
+        industriële subsector in. De energetische overige broeikasgasemissies van de industrie
+        (met uitzondering van raffinaderijen) kunnen met één schuifje worden ingesteld.
     other_emissions_other:
       title: Overig
       short_description:
@@ -52,7 +56,8 @@ nl:
       short_description:
       description: |
         Stel hier de niet-energetische CO<sub>2</sub>- en de overige broeikasgasemissies van
-        de energiesector in.
+        de energiesector in, zoals overige broeikasgassen van elektriciteits-, warmte- en
+        brandstofprodcutie en diffuse emissies.
     other_emissions_waste:
       title: Afval
       short_description:
@@ -64,7 +69,8 @@ nl:
       short_description:
       description: |
         Stel hier de niet-energetische CO<sub>2</sub>- en overige broeikasgasemissies van
-        landgebruik en bosbouw (LULUCF) in.
+        landgebruik en bosbouw (LULUCF) in. CO<sub>2</sub>-emissies zijn positief als CO<sub>2</sub>
+        vrijkomt en negatief als CO<sub>2</sub> door LULUCF wordt verwijderd.
     other_emissions_delayed:
       title: Uitgestelde emissies
       short_description:

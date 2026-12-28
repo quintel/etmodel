@@ -5,10 +5,18 @@ en:
       title: Total greenhouse gas emissions (CO<sub>2</sub> eq)
       short_description:
       description: |
-        Total greenhouse gas emissions of all sectors, split into energetic and non-energetic
-        CO<sub>2</sub> and other greenhouse gases, and delayed CO<sub>2</sub> emissions. This chart
-        includes LULUCF emissions. International transport emissions are only included for the share
-        set in the International transport section.
+        Total greenhouse gas emissions of all sectors, split into:
+        <ul>
+        <li>Energetic CO<sub>2</sub></li>
+        <li>Energetic other greenhouse gases</li>
+        <li>Non-energetic CO<sub>2</sub></li>
+        <li>Non-energetic other greenhouse gases</li>
+        <li>Delayed CO<sub>2</sub> emissions (from other utilisation of captured CO<sub>2</sub> in CCUS)</li>
+        </ul>
+        LULUCF emissions are included in the chart. International transport emissions are only
+        included for the share set in the
+        <a href="/scenario/demand/transport_international_transport/international-transport">
+        International transport</a> section.
     emissions_agriculture:
       title: Greenhouse gas emissions Agriculture (CO<sub>2</sub> eq)
       short_description:
@@ -33,7 +41,8 @@ en:
       short_description:
       description: |
         Greenhouse gas emissions of the energy sector from the production of electricity, heat,
-        fuels, hydrogen and methanol, fugitive emissions and CCUS.
+        fuels, hydrogen and methanol. Also includes fugitive emissions and emissions leaked during
+        transport and storage of CO<sub>2</sub> in CCUS.
     emissions_transport:
       title: Greenhouse gas emissions Transport (CO<sub>2</sub> eq)
       short_description:

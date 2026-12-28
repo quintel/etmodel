@@ -5,11 +5,18 @@ nl:
       title: Totale broeikasgasemissies (CO<sub>2</sub>-eq)
       short_description:
       description: |
-        Totale broeikasgasemissies van alle sectoren, opgesplitst in energetische en
-        niet-energetische CO<sub>2</sub> en overige broeikasgassen, en uitgestelde
-        CO<sub>2</sub>-emissies. Deze grafiek bevat LULUCF-emissies. Emissies van internationaal
+        Totale broeikasgasemissies van alle sectoren, opgesplitst in:
+        <ul>
+        <li>Energetische CO<sub>2</sub></li>
+        <li>Energetische overige broeikasgassen</li>
+        <li>Niet-energetische CO<sub>2</sub></li>
+        <li>Niet-energetische overige broeikasgassen</li>
+        <li>Uitgestelde CO<sub>2</sub>-emissies (van overig gebruik van afgevangen CO<sub>2</sub> bij CCUS)</li>
+        </ul>
+        Emissies van LULUCF zijn meegenomen in de grafiek. Emissies van internationaal
         transport zijn alleen meegenomen voor het aandeel dat is ingesteld in de sectie
-        Internationaal transport.
+        <a href="/scenario/demand/transport_international_transport/international-transport">
+        Internationaal transport</a>.
     emissions_agriculture:
       title: Broeikasgasemissies Landbouw (CO<sub>2</sub>-eq)
       short_description:
@@ -35,7 +42,8 @@ nl:
       short_description:
       description: |
         Broeikasgasemissies van de energiesector door de productie van elektriciteit, warmte,
-        brandstoffen, waterstof en methanol, vluchtige emissies en CCUS.
+        brandstoffen, waterstof en methanol. Omvat ook diffuse emissies en weggelekte emissies
+        tijdens transport en opslag van CO<sub>2</sub> bij CCUS.
     emissions_transport:
       title: Broeikasgasemissies Transport (CO<sub>2</sub>-eq)
       short_description:

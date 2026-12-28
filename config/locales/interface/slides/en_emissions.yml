@@ -5,24 +5,26 @@ en:
       short_description:
       description: |
         Set the non-energetic CO<sub>2</sub> and other greenhouse gas emissions of
-        agriculture below. These emissions include greenhouse gases from energy use by machines and
-        greenhouses, methane (CH<sub>4</sub>) from livestock and manure, nitrous oxide
-        (N<sub>2</sub>O) from soil cultivation and CO<sub>2</sub> from the use of lime.
+        agriculture below. Non-energetic emissions include, among others, methane
+        (CH<sub>4</sub>) from livestock and manure, nitrous oxide (N<sub>2</sub>O) from
+        soil cultivation and CO<sub>2</sub> from the use of lime.
+        Energetic other greenhouse gas emissions are caused by energy use, for example by
+        machines and greenhouses.
     other_emissions_overview:
       title: Overview
       short_description:
       description: |
         The ETM automatically calculates the amount of CO<sub>2</sub> that is emitted as a result of
         energy use. Apart from these CO<sub>2</sub> emissions there are other sources of greenhouse
-        gas (GHG) emissions. In this section you set these ‘other’ emissions per sector, in kton per
+        gas (GHG) emissions. In this section these ‘other’ emissions can be set per sector, in kton per
         year in the future year. They can be separated into the following groups:
         <ul><li>Other greenhouse gases emitted as a result of energy use, such as methane
-        (CH<sub>4</sub>) or nitrous oxide (N<sub>2</sub>O)</li>
+        (CH<sub>4</sub>) or nitrous oxide (N<sub>2</sub>O).</li>
         <li>CO<sub>2</sub> emissions of non-energetic activities, such as the production of cement
-        or indirect emissions</li>
+        or indirect emissions.</li>
         <li>Other greenhouse gas emissions from non-energetic activities, such as methane emissions
-        from manure</li></ul><br/>
-        You can find more information in the
+        from manure.</li></ul><br/>
+        More information can be found in the
         <a href="https://docs.energytransitionmodel.com/main/greenhouse-gases"
         target="_blank">documentation</a>.
     other_emissions_built_environment:
@@ -39,8 +41,9 @@ en:
       title: Industry
       short_description:
       description: |
-        Set the non-energetic CO<sub>2</sub> and other greenhouse gas emissions of
-        industry below.
+        Set the non-energetic CO<sub>2</sub> and other greenhouse gas emissions per
+        industry subsector below. Energetic other greenhouse gas emissions of industry (excluding
+        refineries) can be set with a single slider.
     other_emissions_other:
       title: Other
       short_description:
@@ -52,7 +55,8 @@ en:
       short_description:
       description: |
         Set the non-energetic CO<sub>2</sub> and other greenhouse gas emissions of
-        the energy sector below.
+        the energy sector below, such as other greenhouse gases from electricity, heat and fuel
+        production and fugitive emissions.
     other_emissions_waste:
       title: Waste
       short_description:
@@ -64,7 +68,8 @@ en:
       short_description:
       description: |
         Set the non-energetic CO<sub>2</sub> and other greenhouse gas emissions of
-        land use and forestry (LULUCF) below.
+        land use and forestry (LULUCF) below. CO<sub>2</sub> emissions are positive if CO<sub>2</sub>
+        is released and negative if CO<sub>2</sub> is removed by LULUCF.
     other_emissions_delayed:
       title: Delayed emissions
       short_description:

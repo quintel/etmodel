@@ -66,9 +66,7 @@ class @Chart extends Backbone.Model
   initialize : ->
     # every chart has a series (=~ gqueries) collection. This helps us handling
     # them
-    @series = switch @get('type')
-      when 'scatter' then new ScatterChartSeries()
-      else new ChartSeries()
+    @series = new ChartSeries()
     # this should be called later! It's still here for backwards compatibility
     # with the old jqplot charts. See ETPlugin charts for a better approach.
     @render()
@@ -92,8 +90,6 @@ class @Chart extends Backbone.Model
     switch @get('type')
       when 'bezier'
         if d3_support then D3.bezier.View else BezierChartView
-      when 'time_curve'
-        D3.time_curve.View
       when 'mekko'
         if d3_support then D3.mekko.View else MekkoChartView
       when 'vertical_stacked_bar'
@@ -102,8 +98,6 @@ class @Chart extends Backbone.Model
         if d3_support then D3.line.View else LineChartView
       when 'waterfall'
         if d3_support then D3.waterfall.View else WaterfallChartView
-      when 'horizontal_stacked_bar' then HorizontalStackedBarChartView
-      when 'grouped_vertical_bar'   then GroupedVerticalBarChartView
       # TODO Integrate into 'vertical_stacked_bar' like it was done
       #      for 'co2_emissions' in #2283.
       #      Problem here: Biomass chart contains series which are for
@@ -111,16 +105,10 @@ class @Chart extends Backbone.Model
       when 'co2_emissions_biomass'
         D3.co2_emissions_biomass.View
       when 'html_table'             then @table_view_factory()
-      when 'scatter'
-        if d3_support then D3.scatter.View else ScatterChartView
       when 'sankey'                     then D3.sankey.View
       when 'liquid_fuels'                   then D3.sankey.View
       when 'cost_capacity_bar'          then D3.cost_capacity_bar.View
       when 'd3'                         then @d3_view_factory()
-      when 'import_export_cwe'          then D3.import_export_cwe.View
-      when 'import_export_flows'        then D3.import_export_flows.View
-      when 'import_export_renewables'   then D3.import_export_renewables.View
-      when 'import_export_capacity'     then D3.import_export_capacity.View
       when 'demand_curve'               then D3.dynamic_demand_curve.View
       when 'heat_demand_and_production' then D3.heat_demand_and_production.View
       when 'category_bar'               then D3.category_bar.View
@@ -163,7 +151,7 @@ class @Chart extends Backbone.Model
 
   supported_by_current_browser: =>
     return true if Browser.hasD3Support()
-    _.indexOf(['d3', 'import_export_cwe', 'import_export_capacity', 'import_export_flows', 'import_export_renewables', 'sankey'], @get 'type') == -1
+    _.indexOf(['d3', 'sankey'], @get 'type') == -1
 
   # -- series and values -----------------------------------------------------
 

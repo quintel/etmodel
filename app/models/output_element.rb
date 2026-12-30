@@ -84,22 +84,8 @@ class OutputElement < YModel::Base
       description&.include?('object')
   end
 
-  def block_chart?
-    type == 'block'
-  end
-
-  # some charts need custom html. Others (jqplot and d3) just need a container
-  # div
-  def custom_html?
-    block_chart? || html_table?
-  end
-
   def d3_chart?
     %w[d3 sankey].include?(type)
-  end
-
-  def jqplot_based?
-    !block_chart? && !html_table? && !d3_chart?
   end
 
   # TODO: fix this code with predicate naming.
@@ -154,10 +140,6 @@ class OutputElement < YModel::Base
   # Some charts require custom HTML. This method returns the appropriate
   # template
   def template
-    return nil if jqplot_based? || d3_chart?
-
-    return "output_elements/tables/#{key}" if html_table?
-
-    'output_elements/block_chart'
+    "output_elements/tables/#{key}" if html_table?
   end
 end

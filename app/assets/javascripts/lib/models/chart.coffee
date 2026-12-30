@@ -67,7 +67,6 @@ class @Chart extends Backbone.Model
     # every chart has a series (=~ gqueries) collection. This helps us handling
     # them
     @series = switch @get('type')
-      when 'block' then new BlockChartSeries()
       when 'scatter' then new ScatterChartSeries()
       else new ChartSeries()
     # this should be called later! It's still here for backwards compatibility
@@ -105,7 +104,6 @@ class @Chart extends Backbone.Model
         if d3_support then D3.waterfall.View else WaterfallChartView
       when 'horizontal_stacked_bar' then HorizontalStackedBarChartView
       when 'grouped_vertical_bar'   then GroupedVerticalBarChartView
-      when 'block'                  then BlockChartView
       # TODO Integrate into 'vertical_stacked_bar' like it was done
       #      for 'co2_emissions' in #2283.
       #      Problem here: Biomass chart contains series which are for

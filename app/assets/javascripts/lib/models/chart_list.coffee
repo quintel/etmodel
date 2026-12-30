@@ -402,9 +402,6 @@ class @ChartList extends Backbone.Collection
       e.preventDefault()
       holder_id = $(e.target).parents(".chart_holder").data('holder_id')
       chart = @chart_in_holder holder_id
-      if chart.get('type') == 'block'
-        alert("Sorry, this chart can't be zoomed")
-        return false
 
       zoomChart(
         $(e.target).attr('href'),

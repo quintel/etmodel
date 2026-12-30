@@ -10,7 +10,7 @@ The main scenario action `play` triggers the rendering of `views/scenarios/play.
 
 By calling the `bootstrap()` function on this AppView instance, a ChartList is instantiated and charts are being loaded. The latter involves making one or more AJAX requests to /output_elements/\<chart_id\>. Upon successfully retrieving the associated data, a new Chart object is instantiated and eventually rendered.
 
-As part of the instantiation of a Chart object, a `@series` attribute is added, which adds particular behaviour associated with certain chart types ('block','scatter' or anything else). Next, a call is made to the chart's  `render()` function. As part of this function, a chart's view class is determined and a new instance of that class is created. It's this last class that contains the actual specification of the D3 chart in question (in case the browser does not support D3, a fallback to jqPlot based charts is available for most chart types). Currently there are 13 chart types provided:
+As part of the instantiation of a Chart object, a `@series` attribute is added, which adds particular behaviour associated with certain chart types ('scatter' or anything else). Next, a call is made to the chart's  `render()` function. As part of this function, a chart's view class is determined and a new instance of that class is created. It's this last class that contains the actual specification of the D3 chart in question (in case the browser does not support D3, a fallback to jqPlot based charts is available for most chart types). Currently there are 10 chart types provided:
 
 *Generic*
 * Bezier
@@ -18,15 +18,12 @@ As part of the instantiation of a Chart object, a `@series` attribute is added, 
 * Vertical Stacked Bar
 * Horizontal Stacked Bar
 * Grouped Vertical Bar
-* Target Bar
 * Line
-* Block
 * Sankey
 * Scatter
 * Waterfall
 
 *Specific*
-* Storage
 * CO2 Emissions
 
 ### Adding a new chart type

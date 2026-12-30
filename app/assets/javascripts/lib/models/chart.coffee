@@ -115,7 +115,6 @@ class @Chart extends Backbone.Model
         if d3_support then D3.scatter.View else ScatterChartView
       when 'sankey'                     then D3.sankey.View
       when 'liquid_fuels'                   then D3.sankey.View
-      when 'target_bar'                 then D3.target_bar.View
       when 'cost_capacity_bar'          then D3.cost_capacity_bar.View
       when 'd3'                         then @d3_view_factory()
       when 'storage'                    then D3.storage.View
@@ -165,7 +164,7 @@ class @Chart extends Backbone.Model
 
   supported_by_current_browser: =>
     return true if Browser.hasD3Support()
-    _.indexOf(['d3', 'import_export_cwe', 'import_export_capacity', 'import_export_flows', 'import_export_renewables', 'sankey', 'storage', 'target_bar'], @get 'type') == -1
+    _.indexOf(['d3', 'import_export_cwe', 'import_export_capacity', 'import_export_flows', 'import_export_renewables', 'sankey', 'storage'], @get 'type') == -1
 
   # -- series and values -----------------------------------------------------
 

@@ -352,7 +352,7 @@ table
 div.d3_container
   svg
     display: block
-  &.vertical_stacked_bar, &.waterfall, &.target_bar, &.co2_emissions, &.merit_order, &.cost_capacity_bar, &.category_bar, &.hourly_summarized, &.direct_emissions_per_sector
+  &.vertical_stacked_bar, &.waterfall, &.co2_emissions, &.merit_order, &.cost_capacity_bar, &.category_bar, &.hourly_summarized, &.direct_emissions_per_sector
     svg
       shape-rendering: crispEdges
   text
@@ -455,20 +455,6 @@ div.d3_container
     .y_axis
       text
         font-size: 10px
-  &.target_bar
-    text.target_label
-      font-weight: bold
-      font-size: 10px
-    text.target_unit
-      font-size: 9px
-    text.year_label
-      fill: #fff
-      font-size: 9px
-    .x_axis
-      line, path
-        stroke-opacity: 0.4
-      text
-        font-size: 9px
   &.waterfall
     text.serie
       font-size: 9px

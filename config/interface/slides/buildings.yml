@@ -12,19 +12,16 @@
   key: demand_buildings_insulation
   position: 105
   sidebar_item_key: buildings
-  alt_output_element_key:
   output_element_key: buildings_heating_demand_per_building
 - group_sub_header: of_heat_demand
   key: demand_buildings_heating
   position: 110
   sidebar_item_key: buildings
-  alt_output_element_key: source_of_heat_in_buildings
   output_element_key: source_of_heat_in_buildings
 - group_sub_header: share
   key: demand_buildings_cooling
   position: 115
   sidebar_item_key: buildings
-  alt_output_element_key: source_of_cooling_in_buildings
   output_element_key: source_of_cooling_in_buildings
 - group_sub_header: share_per_carrier
   key: demand_buildings_appliances
@@ -35,13 +32,11 @@
   key: demand_buildings_lighting
   position: 125
   sidebar_item_key: buildings
-  alt_output_element_key: use_of_electricity_in_buildings
   output_element_key: use_of_electricity_in_buildings
 - group_sub_header: "%/year"
   key: demand_buildings_demand_growth
   position: 135
   sidebar_item_key: buildings
-  alt_output_element_key: use_of_final_demand_in_buildings
   output_element_key: use_of_final_demand_in_buildings
 
 - group_sub_header: share

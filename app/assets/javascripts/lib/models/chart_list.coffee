@@ -115,7 +115,7 @@ class @ChartList extends Backbone.Collection
       id: "#{ data.attributes.key }-#{ holder_id }"
       chart_id: data.attributes.key
       container: holder_id
-      html: data.html # tables and block chart
+      html: data.html # tables
       locked: options.locked
       as_table: options.as_table
       prunable: options.prunable

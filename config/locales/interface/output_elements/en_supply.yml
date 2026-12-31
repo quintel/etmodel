@@ -57,10 +57,6 @@ en:
       short_description:
       description: |
         This chart shows the mix of natural gas, green gas and propane in the gas network.
-    mekko_of_bio_footprint:
-      title: Bio-footprint of primary demand
-      short_description: ''
-      description: ''
     mekko_of_electricity_network:
       title: Electricity supply and demand
       short_description: ''
@@ -116,25 +112,6 @@ en:
       title: Biomass demand and potential
       short_description:
       description:
-    flexibility_of_backup_scatter_plot:
-      title: Comparison of electricity backup options
-      short_description: ''
-      description: "This chart shows the additional costs and CO<sub>2</sub> emissions
-        for different backup options for volatile power. Volatile technologies like
-        wind or solar cannot always be relied upon to produce power. This is unfortunate,
-        because most backup plants use fossil fuels, making volatile electricity less
-        free and clean than many people claim or expect it to be. The choice of a
-        backup technology is therefore an important one, as this will determine the
-        effective emissions and costs of electricity for volatile electricity production.\r\n<br/><br/>\r\nThe
-        additional costs and emissions are both expressed per MWh<sub>e</sub> of the
-        volatile electricity production in your scenario."
-    hydrogen_production_for_fertilizers:
-      title: Hydrogen production for the fertilizer industry
-      short_description: ''
-      description: This chart shows the hydrogen production for use in the fertilizer
-        industry in the present and future. The latter is the result of your settings
-        in sections 'Demand' (size of the fertilizers industry) and 'Flexibility'
-        (conversion to gas).
     network_gas_demand:
       title: Network gas demand per hour
       short_description:

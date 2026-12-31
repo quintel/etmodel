@@ -43,12 +43,16 @@ server {
 
     add_header Last-Modified "";
     add_header ETag "";
+
+    # same value as Rails sends: browsers keep the last one they receive
+    add_header Strict-Transport-Security "max-age=63072000; includeSubDomains";
     break;
   }
 
   # send non-static file requests to the app server
   location / {
     try_files $uri @rails;
+    add_header Strict-Transport-Security "max-age=63072000; includeSubDomains";
   }
 
   location @rails {

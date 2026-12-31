@@ -64,7 +64,7 @@ gem 'mysql2'
 gem 'dynamic_form'
 
 # own gems
-gem 'jquery-etmodel-rails', ref: '54baa63', github: 'quintel/etplugin'
+gem 'jquery-etmodel-rails', ref: 'd8b040b', github: 'quintel/etplugin'
 
 # Engine
 gem 'dry-initializer'
